@@ -220,3 +220,4 @@ pg_dump -U postgres -F c database_name > /backup/db_backup.pgdump
 ## New notes
 
 <!-- new-notes -->
+- [Backup tools quick reference](backup-tools-quick-reference.md) — Compare snapshot backups and file sync tools.
