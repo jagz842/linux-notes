@@ -62,7 +62,10 @@ bar() {
 five_pct=$(echo "$input" | jq -r '.rate_limits.five_hour.used_percentage // empty')
 week_pct=$(echo "$input" | jq -r '.rate_limits.seven_day.used_percentage // empty')
 
+dir=$(echo "$input" | jq -r '.workspace.current_dir // .cwd // empty')
 line="${model}"
+[ -n "$dir" ] && line="${line} | ${dir##*/}"
+
 
 # Session token usage (total in+out) and current context fill
 fmt() { awk -v n="$1" 'BEGIN{if(n>=1000000)printf "%.1fM",n/1e6; else if(n>=1000)printf "%.1fK",n/1e3; else printf "%d",n}'; }
@@ -91,13 +94,13 @@ printf "${GREEN}%s${RESET}" "$line"
 Pipe made-up JSON into the script:
 
 ```bash
-echo '{"model":{"display_name":"Sonnet"},"context_window":{"context_window_size":200000,"current_usage":{"input_tokens":12000,"cache_creation_input_tokens":3000,"cache_read_input_tokens":45000}},"rate_limits":{"five_hour":{"used_percentage":42},"seven_day":{"used_percentage":17}}}' | bash ~/.claude/statusline-command.sh
+echo '{"model":{"display_name":"Sonnet"},"workspace":{"current_dir":"/home/user/projects/demo"},"context_window":{"context_window_size":200000,"current_usage":{"input_tokens":12000,"cache_creation_input_tokens":3000,"cache_read_input_tokens":45000}},"rate_limits":{"five_hour":{"used_percentage":42},"seven_day":{"used_percentage":17}}}' | bash ~/.claude/statusline-command.sh
 ```
 
 Expected output:
 
 ```text
-Sonnet | Ctx 60.0K | 5h ████░░░░░░ 42% | Week ██░░░░░░░░ 17%
+Sonnet | demo | Ctx 60.0K | 5h ████░░░░░░ 42% | Week ██░░░░░░░░ 17%
 ```
 
 ## Quick fixes
