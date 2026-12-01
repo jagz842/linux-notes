@@ -31,5 +31,5 @@ Choose a topic for concepts, commands, and related guides. Use the destination s
 | [Ansible](../notes/ansible/) | Inventories, variables, configuration management |
 | [Git and GitLab](../notes/git/) | Version control, Git LFS, GitLab installation |
 | [Server migration](../notes/migration/) | Red Hat and CentOS migrations |
-| [Applications](../notes/applications/) | Desktop tools, AI, media, dashboards, databases |
+| [Applications](../notes/applications/README.md) | Desktop tools, AI, media, dashboards, databases |
 | [Labs and projects](../labs/README.md) | Duplicate-file examples and QGIS tooling |

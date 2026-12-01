@@ -6,7 +6,7 @@
 
 1. Choose the closest folder in the [topic index](topics.md) or capture an unfinished idea in the [inbox](../notes/inbox/README.md).
 2. Keep one concept, task, or troubleshooting case per note. Record the Linux distribution and version, the commands or configuration, expected results, what you tested, and sources.
-3. Link the note from its topic and add it to [LATEST.md](LATEST.md). The helper does both for you.
+3. Link the note from its topic `README.md` (create one with a `<!-- new-notes -->` marker if the folder has none) and add it to [LATEST.md](LATEST.md). The helper does both for you.
 4. After reviewing a note, tick its checkbox in the reading queue and change its status to `reviewed` if it has one. Keep reviewed entries as a learning history.
 
 From the repository root, run with Python 3.9 or later:
