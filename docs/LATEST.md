@@ -9,6 +9,7 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-01 — [Claude Code setup guide](../notes/applications/claude-code/setup-guide.md) — Configure the default model, theme, and a usage status line.
 - [ ] 2026-11-29 — [Backup tools quick reference](../notes/backups/backup-tools-quick-reference.md) — Choose and use Restic, Kopia, Borg, Rclone, and Rsync.
 - [ ] 2026-11-25 — [Find deleted open files with lsof](../notes/file-system/disk/deleted-open-files.md) — Use lsof to diagnose disk space held by unlinked files.
 - [ ] 2026-10-03 — [FFmpeg commands](../notes/applications/ffmpeg.md)
