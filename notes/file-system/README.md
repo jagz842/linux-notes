@@ -16,3 +16,4 @@
 
 <!-- new-notes -->
 - [Find deleted open files with lsof](disk/deleted-open-files.md)
+- [RAIDZ1, ZFS layouts, and traditional RAID](disk/raidz1-zfs-layouts.md)
