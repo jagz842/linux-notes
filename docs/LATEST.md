@@ -9,6 +9,7 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-10 — [Anatomy of an HPC cluster](../notes/hpc/01-foundations/anatomy-of-an-hpc-cluster.md) — Start the HPC learning path: node roles, schedulers, storage tiers, and reading `sinfo`.
 - [ ] 2026-12-06 — [RAIDZ1, ZFS layouts, and traditional RAID](../notes/file-system/disk/raidz1-zfs-layouts.md) — Compare RAIDZ1/2/3 and mirrors, and ZFS against traditional RAID.
 - [ ] 2026-12-01 — [Claude Code setup guide](../notes/applications/claude-code/setup-guide.md) — Configure the default model, theme, and a usage status line.
 - [ ] 2026-11-29 — [Backup tools quick reference](../notes/backups/backup-tools-quick-reference.md) — Choose and use Restic, Kopia, Borg, Rclone, and Rsync.

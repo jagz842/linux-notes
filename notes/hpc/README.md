@@ -1,0 +1,106 @@
+# High-performance computing (HPC)
+
+[Home](../../README.md) · [All topics](../../docs/topics.md) · [Reading queue](../../docs/LATEST.md)
+
+A learning path from first contact with a cluster through to building and running one. Work through the levels in order. Each level ends with a small project to do in a lab.
+
+## How this section is organized
+
+- Notes for each level live in their own folder, such as `01-foundations/`. A folder appears when its first note is written.
+- The roadmap below lists every planned topic. A plain-text item is not written yet; a link is a written note.
+- Create a note with the helper, giving the level folder as the destination:
+
+  ```bash
+  python3 scripts/new_note.py hpc/02-using-a-cluster "Slurm job scripts"
+  ```
+
+  The helper adds the note to **New notes** at the bottom of this page and to the reading queue. Then turn the matching roadmap item into a link.
+- Related notes stay in their existing topic folders and are linked from here.
+
+## Roadmap
+
+### Level 0: Prerequisites
+
+The Linux skills HPC assumes. These are existing notes in other topics.
+
+| Skill | Where to study it |
+| --- | --- |
+| Shell, environment variables, scripting | [Shell and scripting](../shell/README.md) |
+| Remote login and keys | [SSH](../ssh/README.md) |
+| Processes, signals, cgroups | [Processes and job control](../processes/README.md) |
+| Services and logs | [systemd and services](../systemd/README.md) |
+| IP, DNS, firewalls | [Networking](../networking/README.md) |
+| Installing software | [Package management](../packages/README.md) |
+| Building from source | [Build and compilation](../build/) |
+
+### Level 1: Foundations
+
+- [Anatomy of an HPC cluster](01-foundations/anatomy-of-an-hpc-cluster.md)
+- Types of parallelism: task, data, shared memory, distributed memory
+- Amdahl's law and Gustafson's law
+- Measuring performance: FLOPS, bandwidth, latency, and the Top500 list
+- CPU architecture for HPC: cores, sockets, caches, SIMD, NUMA
+
+**Level project:** Inspect a machine's CPUs, memory, and NUMA layout with `lscpu`, `numactl --hardware`, and `free`, and describe it the way a cluster's documentation would.
+
+### Level 2: Using a cluster
+
+- Connecting to a login node and transferring data
+- Environment modules and Lmod
+- Introduction to Slurm: partitions, jobs, and states
+- Slurm job scripts with `sbatch`
+- Interactive jobs with `srun` and `salloc`
+- Job arrays
+- Monitoring and accounting with `squeue`, `sacct`, and `seff`
+- Storage tiers: home, project, and scratch
+
+**Level project:** Install Slurm on a single VM and run batch, interactive, and array jobs.
+
+### Level 3: Parallel programming
+
+- Compilers and optimization flags for HPC
+- OpenMP basics
+- MPI basics with Open MPI and MPICH
+- Hybrid MPI and OpenMP jobs
+- GPU computing basics with CUDA
+- Building scientific software with Spack and EasyBuild
+
+**Level project:** Run an MPI program across two or more VMs through Slurm.
+
+### Level 4: Performance
+
+- Process binding, CPU affinity, and NUMA
+- Profiling with `perf` and NVIDIA Nsight
+- Strong and weak scaling studies
+- Benchmarks: HPL, HPCG, STREAM, and the OSU micro-benchmarks
+
+**Level project:** Measure strong scaling of an MPI program and explain where it stops improving.
+
+### Level 5: Cluster administration
+
+- Cluster provisioning with Warewulf or xCAT
+- Slurm administration: munge, slurmctld, slurmd, and slurmdbd
+- Slurm partitions, QOS, and fair-share scheduling
+- Shared storage with NFS
+- Parallel filesystems: Lustre, BeeGFS, and IBM Storage Scale (GPFS)
+- High-speed networking: InfiniBand and RDMA
+- Central identity with LDAP
+- Cluster monitoring with Prometheus and Grafana
+
+**Level project:** Provision a head node and compute nodes, with shared storage and Slurm accounting.
+
+### Level 6: Advanced
+
+- Containers on clusters: see [Singularity containers](../virtualization/singularity/README.md) and [GPU in a Singularity container](../virtualization/singularity/gpu_in_singularity_container.md)
+- GPU clusters and Multi-Instance GPU (MIG): see [NVIDIA A100](../kernel/gpu/Nvidia-A100.md) and [NVIDIA GPU brands](../kernel/gpu/NVIDIA_GPU_brands.md)
+- Workflow managers: Snakemake and Nextflow
+- HPC in the cloud
+- Slurm compared with Kubernetes for batch workloads
+- Securing a multi-user cluster
+
+**Level project:** Run a containerized GPU or MPI workload through Slurm.
+
+## New notes
+
+<!-- new-notes -->
+- [Anatomy of an HPC cluster](01-foundations/anatomy-of-an-hpc-cluster.md)
