@@ -20,6 +20,7 @@ python3 scripts/new_note.py inbox "Read about cgroups"
 ## Study and reference
 
 - [Follow a learning path](docs/reference.md#-learning-path-recommendations) for beginner through advanced material, or browse the [Red Hat certification tracks](docs/reference.md#-red-hat-certification-tracks).
+- [Learn high-performance computing (HPC)](notes/hpc/README.md) from scratch, from cluster basics and Slurm to MPI, performance tuning, and cluster administration.
 - [Search the detailed reference](docs/reference.md) for command guides, administration procedures, and troubleshooting notes.
 
 ## Repository layout
