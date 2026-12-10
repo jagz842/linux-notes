@@ -11,6 +11,7 @@
 - [🔐 Security & Encryption](#-security--encryption)
 - [🌐 Networking & Network Management](#-networking--network-management)
 - [📦 Virtualization & Containerization](#-virtualization--containerization)
+- [🧮 High-Performance Computing (HPC)](#-high-performance-computing-hpc)
 - [📊 System Monitoring & Performance](#-system-monitoring--performance)
 - [👥 User & Group Management](#-user--group-management)
 - [💿 File Systems & Storage Management](#-file-systems--storage-management)
@@ -190,6 +191,23 @@ Modern containerization and virtualization technologies:
 ### **High-Performance Computing**
 - [`notes/virtualization/singularity/`](../notes/virtualization/singularity/) - Singularity containers for HPC
 - [`notes/virtualization/singularity/gpu_in_singularity_container.md`](../notes/virtualization/singularity/gpu_in_singularity_container.md) - GPU support
+- See also the [HPC learning path](#-high-performance-computing-hpc)
+
+---
+
+## 🧮 High-Performance Computing (HPC)
+
+A step-by-step path from cluster basics to building and running a cluster:
+
+### **Learning Path**
+- [`notes/hpc/README.md`](../notes/hpc/README.md) - HPC roadmap: prerequisites, foundations, using a cluster, parallel programming, performance, administration, and advanced topics
+
+### **Foundations**
+- [`notes/hpc/01-foundations/anatomy-of-an-hpc-cluster.md`](../notes/hpc/01-foundations/anatomy-of-an-hpc-cluster.md) - Node roles, schedulers, storage tiers, and reading `sinfo`
+
+### **Related Notes**
+- [`notes/virtualization/singularity/`](../notes/virtualization/singularity/) - Containers on clusters
+- [`notes/kernel/gpu/Nvidia-A100.md`](../notes/kernel/gpu/Nvidia-A100.md) - Data-center GPUs
 
 ---
 
@@ -492,6 +510,10 @@ Comprehensive troubleshooting and diagnostic tools:
 2. Master [Virtualization](#-virtualization--containerization)
 3. Learn [Automation](#-automation--configuration-management)
 4. Understand [Performance Optimization](#-system-monitoring--performance)
+
+### **HPC Track**
+1. Complete the Beginner Track, plus [SSH](../notes/ssh/README.md)
+2. Follow the [HPC learning path](../notes/hpc/README.md) level by level
 
 ### **Certification Preparation**
 - Follow the [Red Hat Certification Tracks](#-red-hat-certification-tracks) systematically
