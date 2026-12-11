@@ -205,6 +205,9 @@ A step-by-step path from cluster basics to building and running a cluster:
 ### **Foundations**
 - [`notes/hpc/01-foundations/anatomy-of-an-hpc-cluster.md`](../notes/hpc/01-foundations/anatomy-of-an-hpc-cluster.md) - Node roles, schedulers, storage tiers, and reading `sinfo`
 
+### **Case Studies**
+- [`notes/hpc/case-studies/containerized-simulation-environments.md`](../notes/hpc/case-studies/containerized-simulation-environments.md) - Apptainer, hybrid MPI, and Open OnDemand on a production cluster
+
 ### **Related Notes**
 - [`notes/virtualization/singularity/`](../notes/virtualization/singularity/) - Containers on clusters
 - [`notes/kernel/gpu/Nvidia-A100.md`](../notes/kernel/gpu/Nvidia-A100.md) - Data-center GPUs

@@ -85,6 +85,8 @@ The Linux skills HPC assumes. These are existing notes in other topics.
 - Parallel filesystems: Lustre, BeeGFS, and IBM Storage Scale (GPFS)
 - High-speed networking: InfiniBand and RDMA
 - Central identity with LDAP
+- Time synchronization with chrony, and why Slurm depends on it
+- Web access to the cluster with Open OnDemand
 - Cluster monitoring with Prometheus and Grafana
 
 **Level project:** Provision a head node and compute nodes, with shared storage and Slurm accounting.
@@ -100,7 +102,14 @@ The Linux skills HPC assumes. These are existing notes in other topics.
 
 **Level project:** Run a containerized GPU or MPI workload through Slurm.
 
+## Case studies
+
+Real projects, linked to the levels they draw on.
+
+- [Case study: containerized simulation environments on a Slurm cluster](case-studies/containerized-simulation-environments.md): Apptainer, hybrid MPI, and Open OnDemand on a production cluster
+
 ## New notes
 
 <!-- new-notes -->
+- [Case study: containerized simulation environments on a Slurm cluster](case-studies/containerized-simulation-environments.md)
 - [Anatomy of an HPC cluster](01-foundations/anatomy-of-an-hpc-cluster.md)
