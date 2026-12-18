@@ -9,6 +9,12 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [PQC migration planning: NIST IR 8547 and CNSA 2.0](../notes/cryptography/06-post-quantum/pqc-migration-planning.md) — Published deadlines, CNSA 2.0 by category, a phased plan, and vendor questions.
+- [ ] 2026-12-18 — [Cryptographic inventory and crypto-agility](../notes/cryptography/06-post-quantum/cryptographic-inventory-and-agility.md) — What to record, where crypto hides, and a tested host inventory script.
+- [ ] 2026-12-18 — [Hybrid key exchange in TLS and SSH](../notes/cryptography/06-post-quantum/hybrid-key-exchange-tls-ssh.md) — X25519MLKEM768 and mlkem768x25519, the Chrome 124 ClientHello breakage, and troubleshooting.
+- [ ] 2026-12-18 — [ML-DSA, SLH-DSA, and post-quantum signatures](../notes/cryptography/06-post-quantum/ml-dsa-slh-dsa-signatures.md) — Rainbow's break, the PQ signature standards and sizes, and an ML-DSA-87 root already on Ubuntu.
+- [ ] 2026-12-18 — [ML-KEM (FIPS 203) and lattice-based key exchange](../notes/cryptography/06-post-quantum/ml-kem-lattice-key-exchange.md) — KEMs, learning with errors, parameter sets, KyberSlash, and a tested toy LWE script.
+- [ ] 2026-12-18 — [Quantum computing for administrators](../notes/cryptography/06-post-quantum/quantum-computing-for-administrators.md) — Qubits, Shor and Grover, reading quantum headlines, and Mosca's inequality.
 - [ ] 2026-12-18 — [DNSSEC](../notes/cryptography/05-protocols-pki/dnssec.md) — Kaminsky, the Slack outage, the chain of trust, and checking validation with dig.
 - [ ] 2026-12-18 — [WireGuard and the Noise protocol framework](../notes/cryptography/05-protocols-pki/wireguard-and-noise.md) — Fixed cryptography, cryptokey routing, PSKs for quantum resistance, and reading wg show.
 - [ ] 2026-12-18 — [The SSH transport protocol and host keys](../notes/cryptography/05-protocols-pki/ssh-transport-and-host-keys.md) — Terrapin and the xz backdoor, reading ssh -v, host-key trust, and host certificates.

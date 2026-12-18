@@ -98,12 +98,12 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 ### Level 6: Post-quantum cryptography
 
 - [Post-quantum cryptography and the AI question](06-post-quantum/post-quantum-cryptography-and-ai.md)
-- Quantum computing for administrators: what Shor's and Grover's algorithms do
-- ML-KEM (FIPS 203) and lattice-based key exchange
-- ML-DSA (FIPS 204), SLH-DSA (FIPS 205), and post-quantum signatures
-- Hybrid key exchange in TLS and SSH
-- Cryptographic inventory and crypto-agility
-- Migration planning: NIST IR 8547 and NSA CNSA 2.0 timelines
+- [Quantum computing for administrators](06-post-quantum/quantum-computing-for-administrators.md)
+- [ML-KEM (FIPS 203) and lattice-based key exchange](06-post-quantum/ml-kem-lattice-key-exchange.md)
+- [ML-DSA, SLH-DSA, and post-quantum signatures](06-post-quantum/ml-dsa-slh-dsa-signatures.md)
+- [Hybrid key exchange in TLS and SSH](06-post-quantum/hybrid-key-exchange-tls-ssh.md)
+- [Cryptographic inventory and crypto-agility](06-post-quantum/cryptographic-inventory-and-agility.md)
+- [PQC migration planning: NIST IR 8547 and CNSA 2.0](06-post-quantum/pqc-migration-planning.md)
 
 **Level project:** Inventory every key, certificate, and protocol on a test server, then enable hybrid post-quantum key exchange for SSH and nginx and confirm it is negotiated.
 
@@ -141,6 +141,12 @@ Real incidents, linked to the levels they draw on. None written yet.
 ## New notes
 
 <!-- new-notes -->
+- [PQC migration planning: NIST IR 8547 and CNSA 2.0](06-post-quantum/pqc-migration-planning.md)
+- [Cryptographic inventory and crypto-agility](06-post-quantum/cryptographic-inventory-and-agility.md)
+- [Hybrid key exchange in TLS and SSH](06-post-quantum/hybrid-key-exchange-tls-ssh.md)
+- [ML-DSA, SLH-DSA, and post-quantum signatures](06-post-quantum/ml-dsa-slh-dsa-signatures.md)
+- [ML-KEM (FIPS 203) and lattice-based key exchange](06-post-quantum/ml-kem-lattice-key-exchange.md)
+- [Quantum computing for administrators](06-post-quantum/quantum-computing-for-administrators.md)
 - [DNSSEC](05-protocols-pki/dnssec.md)
 - [WireGuard and the Noise protocol framework](05-protocols-pki/wireguard-and-noise.md)
 - [The SSH transport protocol and host keys](05-protocols-pki/ssh-transport-and-host-keys.md)
