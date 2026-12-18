@@ -83,14 +83,14 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ### Level 5: Protocols and PKI
 
-- The TLS 1.3 handshake, step by step
+- [The TLS 1.3 handshake, step by step](05-protocols-pki/tls-1-3-handshake.md)
 - Certificates: see [OpenSSL introduction](../security/encryption/1.openssl-introduction.md), [CSR](../security/encryption/CSR.md), [Common name](../security/encryption/common-name(cn).md), and [Subject Alternative Name](../security/encryption/Subject-Alternative-Name(SAN))
 - Self-signed certificates and private CAs: see [Self-signed SSL certificate](../security/encryption/Self-Signed-SSL-Certificate.md)
 - Automated certificates: see [ACME protocol](../security/encryption/ACME-Protocol.md), [Let's Encrypt](../security/encryption/lets-encrypt.md), and [Certbot](../security/encryption/certbot.md)
-- Mutual TLS (mTLS) between services
-- The SSH transport protocol and host keys
-- WireGuard and the Noise protocol framework
-- DNSSEC
+- [Mutual TLS (mTLS) between services](05-protocols-pki/mutual-tls.md)
+- [The SSH transport protocol and host keys](05-protocols-pki/ssh-transport-and-host-keys.md)
+- [WireGuard and the Noise protocol framework](05-protocols-pki/wireguard-and-noise.md)
+- [DNSSEC](05-protocols-pki/dnssec.md)
 - OpenSSL command reference: see [OpenSSL cheat sheet](../security/encryption/cheat-sheet-by-ChristianLempa.md)
 
 **Level project:** Build a private CA, issue a server and a client certificate, and require mTLS on an nginx test site.
@@ -141,6 +141,11 @@ Real incidents, linked to the levels they draw on. None written yet.
 ## New notes
 
 <!-- new-notes -->
+- [DNSSEC](05-protocols-pki/dnssec.md)
+- [WireGuard and the Noise protocol framework](05-protocols-pki/wireguard-and-noise.md)
+- [The SSH transport protocol and host keys](05-protocols-pki/ssh-transport-and-host-keys.md)
+- [Mutual TLS (mTLS) between services](05-protocols-pki/mutual-tls.md)
+- [The TLS 1.3 handshake, step by step](05-protocols-pki/tls-1-3-handshake.md)
 - [GnuPG keys, signing, and the web of trust](04-public-key/gnupg-keys-and-web-of-trust.md)
 - [Digital signatures and what they prove](04-public-key/digital-signatures.md)
 - [Elliptic curves: P-256, X25519, and Ed25519](04-public-key/elliptic-curves.md)

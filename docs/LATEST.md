@@ -9,6 +9,11 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [DNSSEC](../notes/cryptography/05-protocols-pki/dnssec.md) — Kaminsky, the Slack outage, the chain of trust, and checking validation with dig.
+- [ ] 2026-12-18 — [WireGuard and the Noise protocol framework](../notes/cryptography/05-protocols-pki/wireguard-and-noise.md) — Fixed cryptography, cryptokey routing, PSKs for quantum resistance, and reading wg show.
+- [ ] 2026-12-18 — [The SSH transport protocol and host keys](../notes/cryptography/05-protocols-pki/ssh-transport-and-host-keys.md) — Terrapin and the xz backdoor, reading ssh -v, host-key trust, and host certificates.
+- [ ] 2026-12-18 — [Mutual TLS (mTLS) between services](../notes/cryptography/05-protocols-pki/mutual-tls.md) — Build a lab CA, issue server and client certificates, and require them, with tested results.
+- [ ] 2026-12-18 — [The TLS 1.3 handshake, step by step](../notes/cryptography/05-protocols-pki/tls-1-3-handshake.md) — Each handshake message, TLS 1.2 versus 1.3, auditing servers, and a traced local handshake.
 - [ ] 2026-12-18 — [GnuPG keys, signing, and the web of trust](../notes/cryptography/04-public-key/gnupg-keys-and-web-of-trust.md) — Key anatomy, trust models, the 2019 SKS flooding attack, and key maintenance.
 - [ ] 2026-12-18 — [Digital signatures and what they prove](../notes/cryptography/04-public-key/digital-signatures.md) — The PS3 and SolarWinds lessons, signature algorithms, and signing with OpenSSL and SSH.
 - [ ] 2026-12-18 — [Elliptic curves: P-256, X25519, and Ed25519](../notes/cryptography/04-public-key/elliptic-curves.md) — CurveBall, the curves you'll meet, and why Curve25519 became the default.
