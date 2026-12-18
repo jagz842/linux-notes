@@ -29,6 +29,7 @@ NEW_LABELS = {
 def nums(s): return [int(x) for x in s.split()]
 
 QA = nums("252 251 234 233 208 153 152 151 150 149 148 147 146 145 144 143 100 99 98 97 92")
+KEEP = {143: ["sohail6676"], 144: ["sohail6676"]}  # QA tester stays assigned
 OPS = nums("273 128 127")
 # label -> issue numbers (kind of work). Every issue also gets one rule above.
 LABELS = {
@@ -64,7 +65,10 @@ def main():
         labels = [l for l, ns in LABELS.items() if n in ns]
         if not labels:
             print(f"#{n}: NO RULE - skipped: {i['title']}"); continue
-        want = [] if n in QA else [OPS_ASSIGNEE if n in OPS else DEV_ASSIGNEE]
+        if n in KEEP:
+            want = KEEP[n]
+        else:
+            want = [] if n in QA else [OPS_ASSIGNEE if n in OPS else DEV_ASSIGNEE]
         cur = [a["login"] for a in i["assignees"]]
         add, rm = [a for a in want if a not in cur], [a for a in cur if a not in want]
         print(f"#{n} {labels} +{add} -{rm}  {i['title'][:60]}")
