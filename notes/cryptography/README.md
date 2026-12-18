@@ -52,10 +52,10 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ### Level 2: Symmetric encryption
 
-- AES and block cipher modes: ECB, CBC, CTR, and GCM
-- Stream ciphers and ChaCha20
-- Authenticated encryption (AEAD): AES-GCM and ChaCha20-Poly1305
-- File encryption with `age` and GnuPG
+- [AES and block cipher modes](02-symmetric/aes-and-block-cipher-modes.md)
+- [Stream ciphers and ChaCha20](02-symmetric/stream-ciphers-and-chacha20.md)
+- [Authenticated encryption (AEAD)](02-symmetric/authenticated-encryption-aead.md)
+- [File encryption with age and GnuPG](02-symmetric/file-encryption-with-age-and-gnupg.md)
 - Disk encryption: see [LUKS encryption](../security/encryption/luks-encryption.md)
 
 **Level project:** Encrypt a file with `openssl enc`, flip one byte, and show that it still decrypts. Repeat with `age` and show that it refuses.
@@ -141,6 +141,10 @@ Real incidents, linked to the levels they draw on. None written yet.
 ## New notes
 
 <!-- new-notes -->
+- [File encryption with age and GnuPG](02-symmetric/file-encryption-with-age-and-gnupg.md)
+- [Authenticated encryption (AEAD)](02-symmetric/authenticated-encryption-aead.md)
+- [Stream ciphers and ChaCha20](02-symmetric/stream-ciphers-and-chacha20.md)
+- [AES and block cipher modes](02-symmetric/aes-and-block-cipher-modes.md)
 - [Classical ciphers and frequency analysis](01-foundations/classical-ciphers-and-frequency-analysis.md)
 - [The math you need for cryptography](01-foundations/math-for-cryptography.md)
 - [Randomness and entropy](01-foundations/randomness-and-entropy.md)

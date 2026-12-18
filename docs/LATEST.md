@@ -9,6 +9,10 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [File encryption with age and GnuPG](../notes/cryptography/02-symmetric/file-encryption-with-age-and-gnupg.md) — Encrypt backups to a public key so the sender can't read them, with safe scripting.
+- [ ] 2026-12-18 — [Authenticated encryption (AEAD)](../notes/cryptography/02-symmetric/authenticated-encryption-aead.md) — Tags, associated data, nonce strategies, and a tested nonce-reuse recovery.
+- [ ] 2026-12-18 — [Stream ciphers and ChaCha20](../notes/cryptography/02-symmetric/stream-ciphers-and-chacha20.md) — From WEP's RC4 failure to ChaCha20, and when it beats AES.
+- [ ] 2026-12-18 — [AES and block cipher modes](../notes/cryptography/02-symmetric/aes-and-block-cipher-modes.md) — How AES works, what each mode does, and why Zoom's 2020 ECB mode mattered.
 - [ ] 2026-12-18 — [Classical ciphers and frequency analysis](../notes/cryptography/01-foundations/classical-ciphers-and-frequency-analysis.md) — Break Vigenère with the index of coincidence, and see why AES resists it.
 - [ ] 2026-12-18 — [The math you need for cryptography](../notes/cryptography/01-foundations/math-for-cryptography.md) — XOR, modular arithmetic, hard problems, key-space arithmetic, and toy RSA.
 - [ ] 2026-12-18 — [Randomness and entropy](../notes/cryptography/01-foundations/randomness-and-entropy.md) — The Debian OpenSSL disaster, how the Linux RNG works, and safe random APIs.
