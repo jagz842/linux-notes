@@ -62,11 +62,11 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ### Level 3: Hashing, MACs, and passwords
 
-- Hash functions: SHA-2, SHA-3, and BLAKE2/3
+- [Hash functions: SHA-2, SHA-3, and BLAKE2/3](03-hashing/hash-functions.md)
 - File integrity with checksums: see [Checksums](../security/checksum/README.md)
-- Message authentication codes: HMAC
-- Key derivation: PBKDF2, HKDF, scrypt, and Argon2
-- How Linux stores passwords: `/etc/shadow`, yescrypt, and SHA-512 crypt
+- [Message authentication codes: HMAC](03-hashing/hmac-message-authentication.md)
+- [Key derivation: PBKDF2, HKDF, scrypt, and Argon2](03-hashing/key-derivation-functions.md)
+- [How Linux stores passwords](03-hashing/linux-password-storage.md)
 
 **Level project:** Identify the hash algorithm of every account in a VM's `/etc/shadow`, then time a dictionary attack on a weak test password with John the Ripper.
 
@@ -141,6 +141,10 @@ Real incidents, linked to the levels they draw on. None written yet.
 ## New notes
 
 <!-- new-notes -->
+- [How Linux stores passwords](03-hashing/linux-password-storage.md)
+- [Key derivation: PBKDF2, HKDF, scrypt, and Argon2](03-hashing/key-derivation-functions.md)
+- [Message authentication codes: HMAC](03-hashing/hmac-message-authentication.md)
+- [Hash functions: SHA-2, SHA-3, and BLAKE2/3](03-hashing/hash-functions.md)
 - [File encryption with age and GnuPG](02-symmetric/file-encryption-with-age-and-gnupg.md)
 - [Authenticated encryption (AEAD)](02-symmetric/authenticated-encryption-aead.md)
 - [Stream ciphers and ChaCha20](02-symmetric/stream-ciphers-and-chacha20.md)

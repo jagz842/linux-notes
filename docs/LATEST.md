@@ -9,6 +9,10 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [How Linux stores passwords](../notes/cryptography/03-hashing/linux-password-storage.md) — Read /etc/shadow, identify hash formats, and why passwd and chpasswd can differ.
+- [ ] 2026-12-18 — [Key derivation: PBKDF2, HKDF, scrypt, and Argon2](../notes/cryptography/03-hashing/key-derivation-functions.md) — Password stretching versus key expansion, with measured guess costs.
+- [ ] 2026-12-18 — [Message authentication codes: HMAC](../notes/cryptography/03-hashing/hmac-message-authentication.md) — Why H(secret||data) failed at Flickr, how HMAC fixes it, and verifying webhooks.
+- [ ] 2026-12-18 — [Hash functions: SHA-2, SHA-3, and BLAKE2/3](../notes/cryptography/03-hashing/hash-functions.md) — Hash properties, the Flame MD5 forgery, length extension, and verifying an ISO.
 - [ ] 2026-12-18 — [File encryption with age and GnuPG](../notes/cryptography/02-symmetric/file-encryption-with-age-and-gnupg.md) — Encrypt backups to a public key so the sender can't read them, with safe scripting.
 - [ ] 2026-12-18 — [Authenticated encryption (AEAD)](../notes/cryptography/02-symmetric/authenticated-encryption-aead.md) — Tags, associated data, nonce strategies, and a tested nonce-reuse recovery.
 - [ ] 2026-12-18 — [Stream ciphers and ChaCha20](../notes/cryptography/02-symmetric/stream-ciphers-and-chacha20.md) — From WEP's RC4 failure to ChaCha20, and when it beats AES.
