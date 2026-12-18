@@ -21,6 +21,7 @@ python3 scripts/new_note.py inbox "Read about cgroups"
 
 - [Follow a learning path](docs/reference.md#-learning-path-recommendations) for beginner through advanced material, or browse the [Red Hat certification tracks](docs/reference.md#-red-hat-certification-tracks).
 - [Learn high-performance computing (HPC)](notes/hpc/README.md) from scratch, from cluster basics and Slurm to MPI, performance tuning, and cluster administration.
+- [Master cryptography and cybersecurity](notes/cryptography/README.md) from how encryption works through PKI, post-quantum migration, cryptanalysis, and defending Linux systems.
 - [Search the detailed reference](docs/reference.md) for command guides, administration procedures, and troubleshooting notes.
 
 ## Repository layout

@@ -12,6 +12,7 @@
 - [🌐 Networking & Network Management](#-networking--network-management)
 - [📦 Virtualization & Containerization](#-virtualization--containerization)
 - [🧮 High-Performance Computing (HPC)](#-high-performance-computing-hpc)
+- [🔐 Cryptography & Cybersecurity](#-cryptography--cybersecurity)
 - [📊 System Monitoring & Performance](#-system-monitoring--performance)
 - [👥 User & Group Management](#-user--group-management)
 - [💿 File Systems & Storage Management](#-file-systems--storage-management)
@@ -211,6 +212,25 @@ A step-by-step path from cluster basics to building and running a cluster:
 ### **Related Notes**
 - [`notes/virtualization/singularity/`](../notes/virtualization/singularity/) - Containers on clusters
 - [`notes/kernel/gpu/Nvidia-A100.md`](../notes/kernel/gpu/Nvidia-A100.md) - Data-center GPUs
+
+---
+
+## 🔐 Cryptography & Cybersecurity
+
+A step-by-step path from encryption basics to post-quantum migration and Linux defense:
+
+### **Learning Path**
+- [`notes/cryptography/README.md`](../notes/cryptography/README.md) - Cryptography roadmap: foundations, symmetric encryption, hashing, public-key cryptography, PKI, post-quantum cryptography, cryptanalysis, and defending Linux systems
+
+### **Foundations**
+- [`notes/cryptography/01-foundations/how-encryption-works.md`](../notes/cryptography/01-foundations/how-encryption-works.md) - Security goals, building blocks, cipher modes, and a tamper test
+
+### **Post-Quantum Cryptography**
+- [`notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md`](../notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md) - Quantum and AI threats, NIST PQC standards, and hybrid key exchange in SSH and TLS
+
+### **Related Notes**
+- [`notes/security/encryption/`](../notes/security/encryption/) - OpenSSL, certificates, Let's Encrypt, and LUKS
+- [`notes/ssh/ssh-hardening.md`](../notes/ssh/ssh-hardening.md) - SSH hardening
 
 ---
 

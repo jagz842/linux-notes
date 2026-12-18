@@ -1,0 +1,145 @@
+# Cryptography and cybersecurity
+
+[Home](../../README.md) · [All topics](../../docs/topics.md) · [Reading queue](../../docs/LATEST.md)
+
+A learning path from "what does encryption actually do?" to post-quantum migration, cryptanalysis, and defending Linux systems. Work through the levels in order. Each level ends with a small project to do in a lab VM.
+
+## Why this section exists
+
+Cryptography is changing faster than it has in decades. Two pressures drive it:
+
+- **Quantum computing.** A large enough quantum computer would break RSA, Diffie-Hellman, and elliptic-curve cryptography. NIST published the first post-quantum standards in August 2024, and agencies have set deadlines to retire the old algorithms during the 2030s.
+- **AI-assisted research.** Frontier models speed up bug-hunting, fuzzing, and cryptanalysis research. So far that pressure lands mostly on *implementations and configurations*, not on the mathematics of well-designed ciphers. See [Post-quantum cryptography and the AI question](06-post-quantum/post-quantum-cryptography-and-ai.md).
+
+Both point to the same skill: knowing which cryptography your systems use, why, and how to change it. That is what this path builds.
+
+## How this section is organized
+
+- Notes for each level live in their own folder, such as `01-foundations/`. A folder appears when its first note is written.
+- The roadmap below lists every planned topic. A plain-text item is not written yet; a link is a written note.
+- Create a note with the helper, giving the level folder as the destination:
+
+  ```bash
+  python3 scripts/new_note.py cryptography/02-symmetric "AES and block cipher modes"
+  ```
+
+  The helper adds the note to **New notes** at the bottom of this page and to the reading queue. Then turn the matching roadmap item into a link.
+- Existing notes in [Security](../security/), [SSH](../ssh/README.md), and [Networking](../networking/README.md) stay where they are and are linked from here.
+- Run attack exercises only against systems you own or are authorized to test, such as lab VMs and CTF platforms.
+
+## Roadmap
+
+### Level 0: Prerequisites
+
+| Skill | Where to study it |
+| --- | --- |
+| Shell, pipes, and scripting | [Shell and scripting](../shell/README.md) |
+| Users, groups, and permissions | [Users and groups](../user-and-group/README.md), [Filesystems](../file-system/README.md) |
+| IP, DNS, ports, and firewalls | [Networking](../networking/README.md) |
+| Remote login and keys | [SSH](../ssh/README.md) |
+| Reading logs | [systemd logs](../systemd/systemd-logs.md), [Monitoring](../monitoring/README.md) |
+| Basic Python, for the exercises | Any introductory tutorial |
+
+### Level 1: Foundations
+
+- [How encryption works](01-foundations/how-encryption-works.md)
+- Security goals and threat modeling: confidentiality, integrity, availability, and who the attacker is
+- Randomness and entropy: `/dev/urandom`, `getrandom()`, and why bad randomness breaks everything
+- The math you need: XOR, modular arithmetic, primes, and big-O for key space
+- Classical ciphers and why they fail: Caesar, Vigenère, and frequency analysis
+
+**Level project:** Break a Vigenère ciphertext with frequency analysis in Python, then explain why the same attack fails against AES.
+
+### Level 2: Symmetric encryption
+
+- AES and block cipher modes: ECB, CBC, CTR, and GCM
+- Stream ciphers and ChaCha20
+- Authenticated encryption (AEAD): AES-GCM and ChaCha20-Poly1305
+- File encryption with `age` and GnuPG
+- Disk encryption: see [LUKS encryption](../security/encryption/luks-encryption.md)
+
+**Level project:** Encrypt a file with `openssl enc`, flip one byte, and show that it still decrypts. Repeat with `age` and show that it refuses.
+
+### Level 3: Hashing, MACs, and passwords
+
+- Hash functions: SHA-2, SHA-3, and BLAKE2/3
+- File integrity with checksums: see [Checksums](../security/checksum/README.md)
+- Message authentication codes: HMAC
+- Key derivation: PBKDF2, HKDF, scrypt, and Argon2
+- How Linux stores passwords: `/etc/shadow`, yescrypt, and SHA-512 crypt
+
+**Level project:** Identify the hash algorithm of every account in a VM's `/etc/shadow`, then time a dictionary attack on a weak test password with John the Ripper.
+
+### Level 4: Public-key cryptography
+
+- Diffie-Hellman and ECDH key exchange
+- RSA: key generation, encryption, signatures, and padding
+- Elliptic curves: P-256, X25519, and Ed25519
+- Digital signatures and what they prove
+- GnuPG keys, signing, and the web of trust
+- SSH keys: see [Add an SSH key](../ssh/add-ssh-key.md)
+
+**Level project:** Do a Diffie-Hellman exchange by hand with small numbers in Python, then with `openssl genpkey` and `openssl pkeyutl -derive`.
+
+### Level 5: Protocols and PKI
+
+- The TLS 1.3 handshake, step by step
+- Certificates: see [OpenSSL introduction](../security/encryption/1.openssl-introduction.md), [CSR](../security/encryption/CSR.md), [Common name](../security/encryption/common-name(cn).md), and [Subject Alternative Name](../security/encryption/Subject-Alternative-Name(SAN))
+- Self-signed certificates and private CAs: see [Self-signed SSL certificate](../security/encryption/Self-Signed-SSL-Certificate.md)
+- Automated certificates: see [ACME protocol](../security/encryption/ACME-Protocol.md), [Let's Encrypt](../security/encryption/lets-encrypt.md), and [Certbot](../security/encryption/certbot.md)
+- Mutual TLS (mTLS) between services
+- The SSH transport protocol and host keys
+- WireGuard and the Noise protocol framework
+- DNSSEC
+- OpenSSL command reference: see [OpenSSL cheat sheet](../security/encryption/cheat-sheet-by-ChristianLempa.md)
+
+**Level project:** Build a private CA, issue a server and a client certificate, and require mTLS on an nginx test site.
+
+### Level 6: Post-quantum cryptography
+
+- [Post-quantum cryptography and the AI question](06-post-quantum/post-quantum-cryptography-and-ai.md)
+- Quantum computing for administrators: what Shor's and Grover's algorithms do
+- ML-KEM (FIPS 203) and lattice-based key exchange
+- ML-DSA (FIPS 204), SLH-DSA (FIPS 205), and post-quantum signatures
+- Hybrid key exchange in TLS and SSH
+- Cryptographic inventory and crypto-agility
+- Migration planning: NIST IR 8547 and NSA CNSA 2.0 timelines
+
+**Level project:** Inventory every key, certificate, and protocol on a test server, then enable hybrid post-quantum key exchange for SSH and nginx and confirm it is negotiated.
+
+### Level 7: Cryptanalysis and attacks
+
+- Brute force and key-space arithmetic
+- Side-channel attacks: timing, cache, and power
+- Padding oracles and other chosen-ciphertext attacks
+- Hash collisions: from MD5 to SHAttered (SHA-1)
+- Case studies of implementation failures: Debian OpenSSL (2008), Heartbleed (2014), ROCA (2017), and KyberSlash (2024)
+- The Cryptopals challenges and CTF cryptography
+
+**Level project:** Complete Cryptopals sets 1 and 2, including breaking ECB with byte-at-a-time decryption.
+
+### Level 8: Defending Linux systems
+
+- Hardening a server: see [SSH hardening](../ssh/ssh-hardening.md), [SELinux](../security/selinux/1.Introduction_selinux.md), and [Disable USB storage](../kernel/devices/disable-usb-storage-on-ubuntu.md)
+- Patching: see [APT unattended updates](../packages/apt/unattended-updates.md)
+- Host firewalls: see [firewalld](../networking/firewall/firewalld.md)
+- Network scanning in your own lab: see [nmap](../networking/nmap.md)
+- Auditing with `auditd`, and file integrity with AIDE
+- Malware scanning: see [ClamAV](../security/clamav.md)
+- Secrets management: `pass`, SOPS, and HashiCorp Vault
+- Vulnerability management: CVEs, CVSS, and reading distribution security advisories
+- Intrusion detection with Suricata and Wazuh
+- Incident response on Linux: triage, evidence, and recovery
+- Benchmarks: CIS Benchmarks and OpenSCAP
+
+**Level project:** Harden a fresh VM against a CIS Benchmark with OpenSCAP, then attack it from a second VM and confirm the logs and alerts show what happened.
+
+## Case studies
+
+Real incidents, linked to the levels they draw on. None written yet.
+
+## New notes
+
+<!-- new-notes -->
+- [Post-quantum cryptography and the AI question](06-post-quantum/post-quantum-cryptography-and-ai.md)
+- [How encryption works](01-foundations/how-encryption-works.md)

@@ -21,12 +21,13 @@ Choose a topic for concepts, commands, and related guides. Use the destination s
 | [Monitoring and troubleshooting](../notes/monitoring/README.md) | System performance, disk usage, logs, file changes | `monitoring` |
 | [Virtualization and containers](../notes/virtualization/README.md) | Docker, KVM, VirtualBox, Singularity, Vagrant, WSL | `virtualization` |
 | [High-performance computing (HPC)](../notes/hpc/README.md) | Clusters, Slurm, MPI, parallel filesystems, from beginner to advanced | `hpc/<level-folder>` |
+| [Cryptography and cybersecurity](../notes/cryptography/README.md) | Encryption from scratch, PKI, post-quantum cryptography, cryptanalysis, Linux defense | `cryptography/<level-folder>` |
 
 ## More topics
 
 | Topic | Covers |
 | --- | --- |
-| [Security](../notes/security/) | Certificates, encryption, file integrity, SELinux |
+| [Security](../notes/security/) | Certificates, encryption, file integrity, SELinux. See also [Cryptography and cybersecurity](../notes/cryptography/README.md) |
 | [Time and locale](../notes/time/) | Timezones, system clocks, locale settings |
 | [Build and compilation](../notes/build/) | Toolchains, libraries, building Linux from scratch |
 | [Ansible](../notes/ansible/) | Inventories, variables, configuration management |

@@ -9,6 +9,8 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [Post-quantum cryptography and the AI question](../notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md) — Separate quantum and AI threats, learn the NIST PQC standards, and check SSH and TLS for hybrid key exchange.
+- [ ] 2026-12-18 — [How encryption works](../notes/cryptography/01-foundations/how-encryption-works.md) — Start the cryptography path: security goals, building blocks, cipher modes, and a tamper test.
 - [ ] 2026-12-11 — [Case study: containerized simulation environments on a Slurm cluster](../notes/hpc/case-studies/containerized-simulation-environments.md) — A real mentoring project using Apptainer, hybrid MPI, and Open OnDemand.
 - [ ] 2026-12-10 — [Anatomy of an HPC cluster](../notes/hpc/01-foundations/anatomy-of-an-hpc-cluster.md) — Start the HPC learning path: node roles, schedulers, storage tiers, and reading `sinfo`.
 - [ ] 2026-12-06 — [RAIDZ1, ZFS layouts, and traditional RAID](../notes/file-system/disk/raidz1-zfs-layouts.md) — Compare RAIDZ1/2/3 and mirrors, and ZFS against traditional RAID.
