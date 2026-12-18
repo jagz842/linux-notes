@@ -9,6 +9,11 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [GnuPG keys, signing, and the web of trust](../notes/cryptography/04-public-key/gnupg-keys-and-web-of-trust.md) — Key anatomy, trust models, the 2019 SKS flooding attack, and key maintenance.
+- [ ] 2026-12-18 — [Digital signatures and what they prove](../notes/cryptography/04-public-key/digital-signatures.md) — The PS3 and SolarWinds lessons, signature algorithms, and signing with OpenSSL and SSH.
+- [ ] 2026-12-18 — [Elliptic curves: P-256, X25519, and Ed25519](../notes/cryptography/04-public-key/elliptic-curves.md) — CurveBall, the curves you'll meet, and why Curve25519 became the default.
+- [ ] 2026-12-18 — [RSA: keys, encryption, signatures, and padding](../notes/cryptography/04-public-key/rsa.md) — Bleichenbacher and ROBOT, OAEP and PSS, key sizes, and auditing RSA keys.
+- [ ] 2026-12-18 — [Diffie-Hellman and ECDH key exchange](../notes/cryptography/04-public-key/diffie-hellman-and-ecdh.md) — Logjam, DH by hand, X25519 with OpenSSL, and forward secrecy.
 - [ ] 2026-12-18 — [How Linux stores passwords](../notes/cryptography/03-hashing/linux-password-storage.md) — Read /etc/shadow, identify hash formats, and why passwd and chpasswd can differ.
 - [ ] 2026-12-18 — [Key derivation: PBKDF2, HKDF, scrypt, and Argon2](../notes/cryptography/03-hashing/key-derivation-functions.md) — Password stretching versus key expansion, with measured guess costs.
 - [ ] 2026-12-18 — [Message authentication codes: HMAC](../notes/cryptography/03-hashing/hmac-message-authentication.md) — Why H(secret||data) failed at Flickr, how HMAC fixes it, and verifying webhooks.

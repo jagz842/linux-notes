@@ -72,11 +72,11 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ### Level 4: Public-key cryptography
 
-- Diffie-Hellman and ECDH key exchange
-- RSA: key generation, encryption, signatures, and padding
-- Elliptic curves: P-256, X25519, and Ed25519
-- Digital signatures and what they prove
-- GnuPG keys, signing, and the web of trust
+- [Diffie-Hellman and ECDH key exchange](04-public-key/diffie-hellman-and-ecdh.md)
+- [RSA: keys, encryption, signatures, and padding](04-public-key/rsa.md)
+- [Elliptic curves: P-256, X25519, and Ed25519](04-public-key/elliptic-curves.md)
+- [Digital signatures and what they prove](04-public-key/digital-signatures.md)
+- [GnuPG keys, signing, and the web of trust](04-public-key/gnupg-keys-and-web-of-trust.md)
 - SSH keys: see [Add an SSH key](../ssh/add-ssh-key.md)
 
 **Level project:** Do a Diffie-Hellman exchange by hand with small numbers in Python, then with `openssl genpkey` and `openssl pkeyutl -derive`.
@@ -141,6 +141,11 @@ Real incidents, linked to the levels they draw on. None written yet.
 ## New notes
 
 <!-- new-notes -->
+- [GnuPG keys, signing, and the web of trust](04-public-key/gnupg-keys-and-web-of-trust.md)
+- [Digital signatures and what they prove](04-public-key/digital-signatures.md)
+- [Elliptic curves: P-256, X25519, and Ed25519](04-public-key/elliptic-curves.md)
+- [RSA: keys, encryption, signatures, and padding](04-public-key/rsa.md)
+- [Diffie-Hellman and ECDH key exchange](04-public-key/diffie-hellman-and-ecdh.md)
 - [How Linux stores passwords](03-hashing/linux-password-storage.md)
 - [Key derivation: PBKDF2, HKDF, scrypt, and Argon2](03-hashing/key-derivation-functions.md)
 - [Message authentication codes: HMAC](03-hashing/hmac-message-authentication.md)
