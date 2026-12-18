@@ -9,6 +9,10 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [Classical ciphers and frequency analysis](../notes/cryptography/01-foundations/classical-ciphers-and-frequency-analysis.md) — Break Vigenère with the index of coincidence, and see why AES resists it.
+- [ ] 2026-12-18 — [The math you need for cryptography](../notes/cryptography/01-foundations/math-for-cryptography.md) — XOR, modular arithmetic, hard problems, key-space arithmetic, and toy RSA.
+- [ ] 2026-12-18 — [Randomness and entropy](../notes/cryptography/01-foundations/randomness-and-entropy.md) — The Debian OpenSSL disaster, how the Linux RNG works, and safe random APIs.
+- [ ] 2026-12-18 — [Security goals and threat modeling](../notes/cryptography/01-foundations/security-goals-and-threat-modeling.md) — CIA, STRIDE, attacker types, and a one-page threat model for a backup server.
 - [ ] 2026-12-18 — [Post-quantum cryptography and the AI question](../notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md) — Separate quantum and AI threats, learn the NIST PQC standards, and check SSH and TLS for hybrid key exchange.
 - [ ] 2026-12-18 — [How encryption works](../notes/cryptography/01-foundations/how-encryption-works.md) — Start the cryptography path: security goals, building blocks, cipher modes, and a tamper test.
 - [ ] 2026-12-11 — [Case study: containerized simulation environments on a Slurm cluster](../notes/hpc/case-studies/containerized-simulation-environments.md) — A real mentoring project using Apptainer, hybrid MPI, and Open OnDemand.

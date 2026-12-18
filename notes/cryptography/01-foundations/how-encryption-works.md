@@ -164,7 +164,7 @@ All commands and outputs above were run on Ubuntu 24.04.5 LTS (OpenSSL 3.0.13, G
 - Passwords on the command line (`-pass pass:...`) appear in shell history and in `ps`. Let the tool prompt instead.
 - Never reuse a nonce with the same key in GCM or ChaCha20-Poly1305. It breaks both confidentiality and integrity.
 - [ ] Install `age` and repeat the tamper test.
-- [ ] Next: [Security goals and threat modeling](../README.md#level-1-foundations).
+- [ ] Next: [Security goals and threat modeling](security-goals-and-threat-modeling.md).
 
 ## Sources and related notes
 

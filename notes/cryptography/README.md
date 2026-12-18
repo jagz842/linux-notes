@@ -43,10 +43,10 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 ### Level 1: Foundations
 
 - [How encryption works](01-foundations/how-encryption-works.md)
-- Security goals and threat modeling: confidentiality, integrity, availability, and who the attacker is
-- Randomness and entropy: `/dev/urandom`, `getrandom()`, and why bad randomness breaks everything
-- The math you need: XOR, modular arithmetic, primes, and big-O for key space
-- Classical ciphers and why they fail: Caesar, Vigenère, and frequency analysis
+- [Security goals and threat modeling](01-foundations/security-goals-and-threat-modeling.md)
+- [Randomness and entropy](01-foundations/randomness-and-entropy.md)
+- [The math you need for cryptography](01-foundations/math-for-cryptography.md)
+- [Classical ciphers and frequency analysis](01-foundations/classical-ciphers-and-frequency-analysis.md)
 
 **Level project:** Break a Vigenère ciphertext with frequency analysis in Python, then explain why the same attack fails against AES.
 
@@ -141,5 +141,9 @@ Real incidents, linked to the levels they draw on. None written yet.
 ## New notes
 
 <!-- new-notes -->
+- [Classical ciphers and frequency analysis](01-foundations/classical-ciphers-and-frequency-analysis.md)
+- [The math you need for cryptography](01-foundations/math-for-cryptography.md)
+- [Randomness and entropy](01-foundations/randomness-and-entropy.md)
+- [Security goals and threat modeling](01-foundations/security-goals-and-threat-modeling.md)
 - [Post-quantum cryptography and the AI question](06-post-quantum/post-quantum-cryptography-and-ai.md)
 - [How encryption works](01-foundations/how-encryption-works.md)
