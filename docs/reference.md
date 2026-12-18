@@ -220,13 +220,66 @@ A step-by-step path from cluster basics to building and running a cluster:
 A step-by-step path from encryption basics to post-quantum migration and Linux defense:
 
 ### **Learning Path**
-- [`notes/cryptography/README.md`](../notes/cryptography/README.md) - Cryptography roadmap: foundations, symmetric encryption, hashing, public-key cryptography, PKI, post-quantum cryptography, cryptanalysis, and defending Linux systems
+- [`notes/cryptography/README.md`](../notes/cryptography/README.md) - Cryptography roadmap: eight levels from foundations to defending Linux systems
 
 ### **Foundations**
-- [`notes/cryptography/01-foundations/how-encryption-works.md`](../notes/cryptography/01-foundations/how-encryption-works.md) - Security goals, building blocks, cipher modes, and a tamper test
+- [`notes/cryptography/01-foundations/how-encryption-works.md`](../notes/cryptography/01-foundations/how-encryption-works.md) - How encryption works
+- [`notes/cryptography/01-foundations/security-goals-and-threat-modeling.md`](../notes/cryptography/01-foundations/security-goals-and-threat-modeling.md) - Security goals and threat modeling
+- [`notes/cryptography/01-foundations/randomness-and-entropy.md`](../notes/cryptography/01-foundations/randomness-and-entropy.md) - Randomness and entropy
+- [`notes/cryptography/01-foundations/math-for-cryptography.md`](../notes/cryptography/01-foundations/math-for-cryptography.md) - The math you need for cryptography
+- [`notes/cryptography/01-foundations/classical-ciphers-and-frequency-analysis.md`](../notes/cryptography/01-foundations/classical-ciphers-and-frequency-analysis.md) - Classical ciphers and frequency analysis
 
-### **Post-Quantum Cryptography**
-- [`notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md`](../notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md) - Quantum and AI threats, NIST PQC standards, and hybrid key exchange in SSH and TLS
+### **Symmetric encryption**
+- [`notes/cryptography/02-symmetric/aes-and-block-cipher-modes.md`](../notes/cryptography/02-symmetric/aes-and-block-cipher-modes.md) - AES and block cipher modes
+- [`notes/cryptography/02-symmetric/stream-ciphers-and-chacha20.md`](../notes/cryptography/02-symmetric/stream-ciphers-and-chacha20.md) - Stream ciphers and ChaCha20
+- [`notes/cryptography/02-symmetric/authenticated-encryption-aead.md`](../notes/cryptography/02-symmetric/authenticated-encryption-aead.md) - Authenticated encryption (AEAD)
+- [`notes/cryptography/02-symmetric/file-encryption-with-age-and-gnupg.md`](../notes/cryptography/02-symmetric/file-encryption-with-age-and-gnupg.md) - File encryption with age and GnuPG
+
+### **Hashing, MACs, and passwords**
+- [`notes/cryptography/03-hashing/hash-functions.md`](../notes/cryptography/03-hashing/hash-functions.md) - Hash functions: SHA-2, SHA-3, and BLAKE2/3
+- [`notes/cryptography/03-hashing/hmac-message-authentication.md`](../notes/cryptography/03-hashing/hmac-message-authentication.md) - Message authentication codes: HMAC
+- [`notes/cryptography/03-hashing/key-derivation-functions.md`](../notes/cryptography/03-hashing/key-derivation-functions.md) - Key derivation: PBKDF2, HKDF, scrypt, and Argon2
+- [`notes/cryptography/03-hashing/linux-password-storage.md`](../notes/cryptography/03-hashing/linux-password-storage.md) - How Linux stores passwords
+
+### **Public-key cryptography**
+- [`notes/cryptography/04-public-key/diffie-hellman-and-ecdh.md`](../notes/cryptography/04-public-key/diffie-hellman-and-ecdh.md) - Diffie-Hellman and ECDH key exchange
+- [`notes/cryptography/04-public-key/rsa.md`](../notes/cryptography/04-public-key/rsa.md) - RSA: keys, encryption, signatures, and padding
+- [`notes/cryptography/04-public-key/elliptic-curves.md`](../notes/cryptography/04-public-key/elliptic-curves.md) - Elliptic curves: P-256, X25519, and Ed25519
+- [`notes/cryptography/04-public-key/digital-signatures.md`](../notes/cryptography/04-public-key/digital-signatures.md) - Digital signatures and what they prove
+- [`notes/cryptography/04-public-key/gnupg-keys-and-web-of-trust.md`](../notes/cryptography/04-public-key/gnupg-keys-and-web-of-trust.md) - GnuPG keys, signing, and the web of trust
+
+### **Protocols and PKI**
+- [`notes/cryptography/05-protocols-pki/tls-1-3-handshake.md`](../notes/cryptography/05-protocols-pki/tls-1-3-handshake.md) - The TLS 1.3 handshake, step by step
+- [`notes/cryptography/05-protocols-pki/mutual-tls.md`](../notes/cryptography/05-protocols-pki/mutual-tls.md) - Mutual TLS (mTLS) between services
+- [`notes/cryptography/05-protocols-pki/ssh-transport-and-host-keys.md`](../notes/cryptography/05-protocols-pki/ssh-transport-and-host-keys.md) - The SSH transport protocol and host keys
+- [`notes/cryptography/05-protocols-pki/wireguard-and-noise.md`](../notes/cryptography/05-protocols-pki/wireguard-and-noise.md) - WireGuard and the Noise protocol framework
+- [`notes/cryptography/05-protocols-pki/dnssec.md`](../notes/cryptography/05-protocols-pki/dnssec.md) - DNSSEC
+
+### **Post-quantum cryptography**
+- [`notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md`](../notes/cryptography/06-post-quantum/post-quantum-cryptography-and-ai.md) - Post-quantum cryptography and the AI question
+- [`notes/cryptography/06-post-quantum/quantum-computing-for-administrators.md`](../notes/cryptography/06-post-quantum/quantum-computing-for-administrators.md) - Quantum computing for administrators
+- [`notes/cryptography/06-post-quantum/ml-kem-lattice-key-exchange.md`](../notes/cryptography/06-post-quantum/ml-kem-lattice-key-exchange.md) - ML-KEM (FIPS 203) and lattice-based key exchange
+- [`notes/cryptography/06-post-quantum/ml-dsa-slh-dsa-signatures.md`](../notes/cryptography/06-post-quantum/ml-dsa-slh-dsa-signatures.md) - ML-DSA, SLH-DSA, and post-quantum signatures
+- [`notes/cryptography/06-post-quantum/hybrid-key-exchange-tls-ssh.md`](../notes/cryptography/06-post-quantum/hybrid-key-exchange-tls-ssh.md) - Hybrid key exchange in TLS and SSH
+- [`notes/cryptography/06-post-quantum/cryptographic-inventory-and-agility.md`](../notes/cryptography/06-post-quantum/cryptographic-inventory-and-agility.md) - Cryptographic inventory and crypto-agility
+- [`notes/cryptography/06-post-quantum/pqc-migration-planning.md`](../notes/cryptography/06-post-quantum/pqc-migration-planning.md) - PQC migration planning: NIST IR 8547 and CNSA 2.0
+
+### **Cryptanalysis and attacks**
+- [`notes/cryptography/07-cryptanalysis/brute-force-and-key-space.md`](../notes/cryptography/07-cryptanalysis/brute-force-and-key-space.md) - Brute force and key-space arithmetic
+- [`notes/cryptography/07-cryptanalysis/side-channel-attacks.md`](../notes/cryptography/07-cryptanalysis/side-channel-attacks.md) - Side-channel attacks: timing, cache, and power
+- [`notes/cryptography/07-cryptanalysis/padding-oracles.md`](../notes/cryptography/07-cryptanalysis/padding-oracles.md) - Padding oracles and chosen-ciphertext attacks
+- [`notes/cryptography/07-cryptanalysis/hash-collisions-md5-to-shattered.md`](../notes/cryptography/07-cryptanalysis/hash-collisions-md5-to-shattered.md) - Hash collisions: from MD5 to SHAttered
+- [`notes/cryptography/07-cryptanalysis/implementation-failure-case-studies.md`](../notes/cryptography/07-cryptanalysis/implementation-failure-case-studies.md) - Case studies of implementation failures
+- [`notes/cryptography/07-cryptanalysis/cryptopals-and-ctf-cryptography.md`](../notes/cryptography/07-cryptanalysis/cryptopals-and-ctf-cryptography.md) - The Cryptopals challenges and CTF cryptography
+
+### **Defending Linux systems**
+- [`notes/cryptography/08-defending-linux/hardening-a-linux-server.md`](../notes/cryptography/08-defending-linux/hardening-a-linux-server.md) - Hardening a Linux server
+- [`notes/cryptography/08-defending-linux/auditd-and-aide.md`](../notes/cryptography/08-defending-linux/auditd-and-aide.md) - Auditing with auditd and file integrity with AIDE
+- [`notes/cryptography/08-defending-linux/secrets-management.md`](../notes/cryptography/08-defending-linux/secrets-management.md) - Secrets management: pass, SOPS, and HashiCorp Vault
+- [`notes/cryptography/08-defending-linux/vulnerability-management.md`](../notes/cryptography/08-defending-linux/vulnerability-management.md) - Vulnerability management: CVEs, CVSS, and security advisories
+- [`notes/cryptography/08-defending-linux/intrusion-detection-suricata-wazuh.md`](../notes/cryptography/08-defending-linux/intrusion-detection-suricata-wazuh.md) - Intrusion detection with Suricata and Wazuh
+- [`notes/cryptography/08-defending-linux/incident-response-on-linux.md`](../notes/cryptography/08-defending-linux/incident-response-on-linux.md) - Incident response on Linux: triage, evidence, and recovery
+- [`notes/cryptography/08-defending-linux/cis-benchmarks-and-openscap.md`](../notes/cryptography/08-defending-linux/cis-benchmarks-and-openscap.md) - CIS Benchmarks and OpenSCAP
 
 ### **Related Notes**
 - [`notes/security/encryption/`](../notes/security/encryption/) - OpenSSL, certificates, Let's Encrypt, and LUKS

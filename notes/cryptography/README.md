@@ -120,27 +120,37 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ### Level 8: Defending Linux systems
 
-- Hardening a server: see [SSH hardening](../ssh/ssh-hardening.md), [SELinux](../security/selinux/1.Introduction_selinux.md), and [Disable USB storage](../kernel/devices/disable-usb-storage-on-ubuntu.md)
+- [Hardening a Linux server](08-defending-linux/hardening-a-linux-server.md). See also [SSH hardening](../ssh/ssh-hardening.md), [SELinux](../security/selinux/1.Introduction_selinux.md), and [Disable USB storage](../kernel/devices/disable-usb-storage-on-ubuntu.md)
 - Patching: see [APT unattended updates](../packages/apt/unattended-updates.md)
 - Host firewalls: see [firewalld](../networking/firewall/firewalld.md)
 - Network scanning in your own lab: see [nmap](../networking/nmap.md)
-- Auditing with `auditd`, and file integrity with AIDE
+- [Auditing with auditd and file integrity with AIDE](08-defending-linux/auditd-and-aide.md)
 - Malware scanning: see [ClamAV](../security/clamav.md)
-- Secrets management: `pass`, SOPS, and HashiCorp Vault
-- Vulnerability management: CVEs, CVSS, and reading distribution security advisories
-- Intrusion detection with Suricata and Wazuh
-- Incident response on Linux: triage, evidence, and recovery
-- Benchmarks: CIS Benchmarks and OpenSCAP
+- [Secrets management: pass, SOPS, and HashiCorp Vault](08-defending-linux/secrets-management.md)
+- [Vulnerability management: CVEs, CVSS, and security advisories](08-defending-linux/vulnerability-management.md)
+- [Intrusion detection with Suricata and Wazuh](08-defending-linux/intrusion-detection-suricata-wazuh.md)
+- [Incident response on Linux: triage, evidence, and recovery](08-defending-linux/incident-response-on-linux.md)
+- [CIS Benchmarks and OpenSCAP](08-defending-linux/cis-benchmarks-and-openscap.md)
 
 **Level project:** Harden a fresh VM against a CIS Benchmark with OpenSCAP, then attack it from a second VM and confirm the logs and alerts show what happened.
 
 ## Case studies
 
-Real incidents, linked to the levels they draw on. None written yet.
+Every note opens with a real incident. These notes collect several at once:
+
+- [Case studies of implementation failures](07-cryptanalysis/implementation-failure-case-studies.md): Debian OpenSSL, Heartbleed, ROCA, goto fail, CurveBall, KyberSlash, the xz backdoor, and more
+- [Incident response on Linux](08-defending-linux/incident-response-on-linux.md): the Ebury SSH backdoor and how to respond to a compromise
 
 ## New notes
 
 <!-- new-notes -->
+- [CIS Benchmarks and OpenSCAP](08-defending-linux/cis-benchmarks-and-openscap.md)
+- [Incident response on Linux: triage, evidence, and recovery](08-defending-linux/incident-response-on-linux.md)
+- [Intrusion detection with Suricata and Wazuh](08-defending-linux/intrusion-detection-suricata-wazuh.md)
+- [Vulnerability management: CVEs, CVSS, and security advisories](08-defending-linux/vulnerability-management.md)
+- [Secrets management: pass, SOPS, and HashiCorp Vault](08-defending-linux/secrets-management.md)
+- [Auditing with auditd and file integrity with AIDE](08-defending-linux/auditd-and-aide.md)
+- [Hardening a Linux server](08-defending-linux/hardening-a-linux-server.md)
 - [The Cryptopals challenges and CTF cryptography](07-cryptanalysis/cryptopals-and-ctf-cryptography.md)
 - [Case studies of implementation failures](07-cryptanalysis/implementation-failure-case-studies.md)
 - [Hash collisions: from MD5 to SHAttered](07-cryptanalysis/hash-collisions-md5-to-shattered.md)

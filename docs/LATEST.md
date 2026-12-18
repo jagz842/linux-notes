@@ -9,6 +9,13 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [CIS Benchmarks and OpenSCAP](../notes/cryptography/08-defending-linux/cis-benchmarks-and-openscap.md) — Baselines, SCAP terms, reading results, and scanning with oscap or usg.
+- [ ] 2026-12-18 — [Incident response on Linux: triage, evidence, and recovery](../notes/cryptography/08-defending-linux/incident-response-on-linux.md) — Ebury, response phases, order of volatility, persistence locations, and a triage script.
+- [ ] 2026-12-18 — [Intrusion detection with Suricata and Wazuh](../notes/cryptography/08-defending-linux/intrusion-detection-suricata-wazuh.md) — Target's ignored alerts, detection types, Suricata eve.json, and Wazuh components.
+- [ ] 2026-12-18 — [Vulnerability management: CVEs, CVSS, and security advisories](../notes/cryptography/08-defending-linux/vulnerability-management.md) — Equifax, CVE/CVSS/EPSS/KEV, backports, and reading pro security-status.
+- [ ] 2026-12-18 — [Secrets management: pass, SOPS, and HashiCorp Vault](../notes/cryptography/08-defending-linux/secrets-management.md) — Uber's leaked key, where secrets leak, and tools from pass to Vault.
+- [ ] 2026-12-18 — [Auditing with auditd and file integrity with AIDE](../notes/cryptography/08-defending-linux/auditd-and-aide.md) — The 2011 kernel.org compromise, audit rules, reading events, and AIDE baselines.
+- [ ] 2026-12-18 — [Hardening a Linux server](../notes/cryptography/08-defending-linux/hardening-a-linux-server.md) — Mirai and default passwords, hardening layers, kernel settings, and a tested read-only audit.
 - [ ] 2026-12-18 — [The Cryptopals challenges and CTF cryptography](../notes/cryptography/07-cryptanalysis/cryptopals-and-ctf-cryptography.md) — What each Cryptopals set teaches, where to practice, and common CTF patterns.
 - [ ] 2026-12-18 — [Case studies of implementation failures](../notes/cryptography/07-cryptanalysis/implementation-failure-case-studies.md) — Ten real failures from Debian to xz, their patterns, and a response checklist.
 - [ ] 2026-12-18 — [Hash collisions: from MD5 to SHAttered](../notes/cryptography/07-cryptanalysis/hash-collisions-md5-to-shattered.md) — The rogue CA, collision types, the birthday bound, and finding SHA-1 in use.
