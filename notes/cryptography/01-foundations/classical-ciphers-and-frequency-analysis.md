@@ -130,7 +130,7 @@ Run on 2026-12-18 against a 576-letter paragraph about a backup failure. The scr
 
 ## Sources and related notes
 
-- The National Archives (UK), Mary Queen of Scots cipher letters: <https://www.nationalarchives.gov.uk/education/resources/mary-queen-of-scots/>
+- Babington Plot overview and sources: <https://en.wikipedia.org/wiki/Babington_Plot>
 - Simon Singh, *The Code Book* (1999), chapters 1–4
 - Cryptopals challenge 6, breaking repeating-key XOR (the same idea in bytes): <https://cryptopals.com/sets/1/challenges/6>
 - Related: [The math you need](math-for-cryptography.md), [How encryption works](how-encryption-works.md)

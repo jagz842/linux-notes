@@ -99,7 +99,7 @@ Reading `ss -tln`:
 
 ## Verification
 
-`ss -tln` was run on Ubuntu 24.04.5 LTS on 2026-12-18; the loopback-only services matched the table. The other commands are standard and were not run with root privileges here. The 2020 Twitter incident details come from the New York State Department of Financial Services report.
+`ss -tln` was run on Ubuntu 24.04.5 LTS on 2026-12-18; the loopback-only services matched the table. The other commands are standard and were not run with root privileges here. The 2020 Twitter incident details come from the New York State Department of Financial Services investigation report, published in October 2020.
 
 ## Gotchas and follow-up
 
@@ -113,5 +113,5 @@ Reading `ss -tln`:
 
 - Threat Modeling Manifesto: <https://www.threatmodelingmanifesto.org/>
 - OWASP Threat Modeling Cheat Sheet: <https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html>
-- NYDFS report on the 2020 Twitter investigation: <https://www.dfs.ny.gov/Twitter_Report>
+- 2020 Twitter account hijacking, with links to the NYDFS investigation report: <https://en.wikipedia.org/wiki/2020_Twitter_account_hijacking>
 - Related: [How encryption works](how-encryption-works.md), [SSH hardening](../../ssh/ssh-hardening.md)

@@ -109,12 +109,12 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ### Level 7: Cryptanalysis and attacks
 
-- Brute force and key-space arithmetic
-- Side-channel attacks: timing, cache, and power
-- Padding oracles and other chosen-ciphertext attacks
-- Hash collisions: from MD5 to SHAttered (SHA-1)
-- Case studies of implementation failures: Debian OpenSSL (2008), Heartbleed (2014), ROCA (2017), and KyberSlash (2024)
-- The Cryptopals challenges and CTF cryptography
+- [Brute force and key-space arithmetic](07-cryptanalysis/brute-force-and-key-space.md)
+- [Side-channel attacks: timing, cache, and power](07-cryptanalysis/side-channel-attacks.md)
+- [Padding oracles and chosen-ciphertext attacks](07-cryptanalysis/padding-oracles.md)
+- [Hash collisions: from MD5 to SHAttered](07-cryptanalysis/hash-collisions-md5-to-shattered.md)
+- [Case studies of implementation failures](07-cryptanalysis/implementation-failure-case-studies.md)
+- [The Cryptopals challenges and CTF cryptography](07-cryptanalysis/cryptopals-and-ctf-cryptography.md)
 
 **Level project:** Complete Cryptopals sets 1 and 2, including breaking ECB with byte-at-a-time decryption.
 
@@ -141,6 +141,12 @@ Real incidents, linked to the levels they draw on. None written yet.
 ## New notes
 
 <!-- new-notes -->
+- [The Cryptopals challenges and CTF cryptography](07-cryptanalysis/cryptopals-and-ctf-cryptography.md)
+- [Case studies of implementation failures](07-cryptanalysis/implementation-failure-case-studies.md)
+- [Hash collisions: from MD5 to SHAttered](07-cryptanalysis/hash-collisions-md5-to-shattered.md)
+- [Padding oracles and chosen-ciphertext attacks](07-cryptanalysis/padding-oracles.md)
+- [Side-channel attacks: timing, cache, and power](07-cryptanalysis/side-channel-attacks.md)
+- [Brute force and key-space arithmetic](07-cryptanalysis/brute-force-and-key-space.md)
 - [PQC migration planning: NIST IR 8547 and CNSA 2.0](06-post-quantum/pqc-migration-planning.md)
 - [Cryptographic inventory and crypto-agility](06-post-quantum/cryptographic-inventory-and-agility.md)
 - [Hybrid key exchange in TLS and SSH](06-post-quantum/hybrid-key-exchange-tls-ssh.md)

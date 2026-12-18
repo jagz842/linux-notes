@@ -9,6 +9,12 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-18 — [The Cryptopals challenges and CTF cryptography](../notes/cryptography/07-cryptanalysis/cryptopals-and-ctf-cryptography.md) — What each Cryptopals set teaches, where to practice, and common CTF patterns.
+- [ ] 2026-12-18 — [Case studies of implementation failures](../notes/cryptography/07-cryptanalysis/implementation-failure-case-studies.md) — Ten real failures from Debian to xz, their patterns, and a response checklist.
+- [ ] 2026-12-18 — [Hash collisions: from MD5 to SHAttered](../notes/cryptography/07-cryptanalysis/hash-collisions-md5-to-shattered.md) — The rogue CA, collision types, the birthday bound, and finding SHA-1 in use.
+- [ ] 2026-12-18 — [Padding oracles and chosen-ciphertext attacks](../notes/cryptography/07-cryptanalysis/padding-oracles.md) — The ASP.NET attack, how CBC padding leaks, and a working padding-oracle script.
+- [ ] 2026-12-18 — [Side-channel attacks: timing, cache, and power](../notes/cryptography/07-cryptanalysis/side-channel-attacks.md) — TPM-FAIL, side-channel types, constant-time rules, and a tested timing attack.
+- [ ] 2026-12-18 — [Brute force and key-space arithmetic](../notes/cryptography/07-cryptanalysis/brute-force-and-key-space.md) — Deep Crack and DES, password entropy, cracking methods, and online versus offline attacks.
 - [ ] 2026-12-18 — [PQC migration planning: NIST IR 8547 and CNSA 2.0](../notes/cryptography/06-post-quantum/pqc-migration-planning.md) — Published deadlines, CNSA 2.0 by category, a phased plan, and vendor questions.
 - [ ] 2026-12-18 — [Cryptographic inventory and crypto-agility](../notes/cryptography/06-post-quantum/cryptographic-inventory-and-agility.md) — What to record, where crypto hides, and a tested host inventory script.
 - [ ] 2026-12-18 — [Hybrid key exchange in TLS and SSH](../notes/cryptography/06-post-quantum/hybrid-key-exchange-tls-ssh.md) — X25519MLKEM768 and mlkem768x25519, the Chrome 124 ClientHello breakage, and troubleshooting.
