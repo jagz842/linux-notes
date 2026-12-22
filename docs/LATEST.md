@@ -9,6 +9,7 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-22 — [OverlayFS in Docker](../notes/virtualization/docker/overlayfs-in-docker.md) — Diagnose copy-up, writable-layer growth, and which data survives container replacement.
 - [ ] 2026-12-18 — [CIS Benchmarks and OpenSCAP](../notes/cryptography/08-defending-linux/cis-benchmarks-and-openscap.md) — Baselines, SCAP terms, reading results, and scanning with oscap or usg.
 - [ ] 2026-12-18 — [Incident response on Linux: triage, evidence, and recovery](../notes/cryptography/08-defending-linux/incident-response-on-linux.md) — Ebury, response phases, order of volatility, persistence locations, and a triage script.
 - [ ] 2026-12-18 — [Intrusion detection with Suricata and Wazuh](../notes/cryptography/08-defending-linux/intrusion-detection-suricata-wazuh.md) — Target's ignored alerts, detection types, Suricata eve.json, and Wazuh components.
