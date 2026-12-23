@@ -9,6 +9,7 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2026-12-23 — [Codex CLI status line configuration](../notes/applications/codex/statusline.md) — Configure `[tui]` in `config.toml` to show model with reasoning, project name, 5-hour/weekly limits, and used tokens.
 - [ ] 2026-12-23 — [Antigravity CLI custom status line](../notes/applications/antigravity-cli/statusline.md) — Configure a status line script showing session context tokens used, 5-hour limit %, and weekly limit %.
 - [ ] 2026-12-22 — [OverlayFS in Docker](../notes/virtualization/docker/overlayfs-in-docker.md) — Diagnose copy-up, writable-layer growth, and which data survives container replacement.
 - [ ] 2026-12-18 — [CIS Benchmarks and OpenSCAP](../notes/cryptography/08-defending-linux/cis-benchmarks-and-openscap.md) — Baselines, SCAP terms, reading results, and scanning with oscap or usg.

@@ -7,6 +7,7 @@
 | Area | Notes |
 | --- | --- |
 | Antigravity CLI | [Custom status line: context tokens and quota limits](antigravity-cli/statusline.md) |
+| Codex CLI | [Status line configuration](codex/statusline.md) |
 | Claude Code | [Setup guide: model, theme, status line](claude-code/setup-guide.md) |
 | AI | [Download a Hugging Face model](ai/download-hf-model.md) |
 | Media | [FFmpeg commands](ffmpeg.md) |
