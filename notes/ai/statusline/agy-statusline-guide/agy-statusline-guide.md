@@ -41,7 +41,7 @@ Quota bars and percentages change color by utilization:
 
 ```bash
 mkdir -p ~/.local/bin
-cp notes/ai/statusline/agy-statusline.sh ~/.local/bin/agy-statusline.sh
+cp notes/ai/statusline/agy-statusline-guide/agy-statusline.sh ~/.local/bin/agy-statusline.sh
 chmod +x ~/.local/bin/agy-statusline.sh
 ```
 
@@ -98,7 +98,7 @@ Gemini 4 Neon (High) | demo | Ctx 84.2K/1M | 5h ██░░░░░░░░ 1
 
 | Symptom | Fix |
 | --- | --- |
-| `Statusline disabled after 30 consecutive failures` | Confirm the script is executable (`chmod +x ~/.local/bin/agy-statusline.sh`) and `jq` is installed (`sudo apt install jq`), then run `/statusline enable` |
+| `Statusline disabled after 30 consecutive failures` | Confirm the script is executable (`chmod +x ~/.local/bin/agy-statusline.sh`) and `jq` is installed (`sudo apt install jq`), then run `/statusline on` |
 | Only `Antigravity \| Ctx 0 \| 5h -- \| Week --` shown | Verify `jq` is on `PATH` and run the test command above to inspect errors |
 | `5h --` or `Week --` shown | The active session or plan tier did not include that quota bucket in the payload (for example, before the first quota fetch or on pay-as-you-go accounts without fixed windows) |
 | Broken bar characters | Use a UTF-8 locale and a terminal font that supports Unicode block elements (`█` and `░`) |
@@ -107,6 +107,12 @@ Gemini 4 Neon (High) | demo | Ctx 84.2K/1M | 5h ██░░░░░░░░ 1
 ## Verification
 
 Tested on Linux with `bash`, `jq`, and `awk` against six payloads: full Gemini payload with `current_usage` and both `gemini-5h`/`gemini-weekly` buckets, fresh session (`current_usage: null`, no `quota`), third-party model selecting `3p-5h`/`3p-weekly` over `gemini-*`, partial quota payload with only `gemini-weekly`, empty `stdin`, and malformed JSON. All cases exited with status `0`.
+
+## Related guides
+
+- [AI CLI status lines overview](../README.md)
+- [Claude Code status line](../claude-code-statusline-guide/claude-code-statusline-guide.md)
+- [Codex CLI status line](../codex-statusline-guide/codex-statusline-guide.md)
 
 ## Sources
 

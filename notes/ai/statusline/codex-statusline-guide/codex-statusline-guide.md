@@ -51,8 +51,8 @@ Instead of editing `~/.codex/config.toml` by hand, run `/statusline` inside an a
 | CLI | Config file | Mechanism | Note |
 | --- | --- | --- | --- |
 | Codex CLI | `~/.codex/config.toml` (`[tui]`) | Built-in `status_line` item list | This page |
-| Antigravity CLI | `~/.gemini/antigravity-cli/settings.json` | Custom script reading JSON on `stdin` via `/statusline` | [Antigravity CLI status line](antigravity-cli.md) |
-| Claude Code | `~/.claude/settings.json` | Custom script reading JSON on `stdin` | [Claude Code setup guide](../../applications/claude-code/setup-guide.md) |
+| Antigravity CLI | `~/.gemini/antigravity-cli/settings.json` | Custom script reading JSON on `stdin` via `/statusline` | [Antigravity CLI status line](../agy-statusline-guide/agy-statusline-guide.md) |
+| Claude Code | `~/.claude/settings.json` | Custom script reading JSON on `stdin` | [Claude Code status line](../claude-code-statusline-guide/claude-code-statusline-guide.md) |
 
 ## Quick fixes
 

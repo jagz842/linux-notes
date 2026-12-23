@@ -6,7 +6,6 @@
 
 | Area | Notes |
 | --- | --- |
-| Claude Code | [Setup guide: model, theme, status line](claude-code/setup-guide.md) |
 | AI | [Download a Hugging Face model](ai/download-hf-model.md) |
 | Media | [FFmpeg commands](ffmpeg.md) |
 | Display | [X11 window](display/X11_window.md), [Xwayland](display/Xwayland.md), [xrandr and xdpyinfo](display/xrandr_and_xdpyinfo.md), [GDM (GNOME Display Manager)](display/GDM-GNOME-Display-Manager.txt) |
