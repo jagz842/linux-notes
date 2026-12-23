@@ -9,8 +9,8 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
-- [ ] 2026-12-23 — [Codex CLI status line configuration](../notes/ai/statusline/codex.md) — Configure `[tui]` in `config.toml` to show model with reasoning, project name, 5-hour/weekly limits, and used tokens.
-- [ ] 2026-12-23 — [Antigravity CLI custom status line](../notes/ai/statusline/antigravity-cli.md) — Configure a status line script showing session context tokens used, 5-hour limit %, and weekly limit %.
+- [ ] 2026-12-23 — [Codex CLI status line configuration](../notes/ai/statusline/codex-statusline-guide/codex-statusline-guide.md) — Configure `[tui]` in `config.toml` to show model with reasoning, project name, 5-hour/weekly limits, and used tokens.
+- [ ] 2026-12-23 — [Antigravity CLI custom status line](../notes/ai/statusline/agy-statusline-guide/agy-statusline-guide.md) — Configure a status line script showing session context tokens used, 5-hour limit %, and weekly limit %.
 - [ ] 2026-12-22 — [OverlayFS in Docker](../notes/virtualization/docker/overlayfs-in-docker.md) — Diagnose copy-up, writable-layer growth, and which data survives container replacement.
 - [ ] 2026-12-18 — [CIS Benchmarks and OpenSCAP](../notes/cryptography/08-defending-linux/cis-benchmarks-and-openscap.md) — Baselines, SCAP terms, reading results, and scanning with oscap or usg.
 - [ ] 2026-12-18 — [Incident response on Linux: triage, evidence, and recovery](../notes/cryptography/08-defending-linux/incident-response-on-linux.md) — Ebury, response phases, order of volatility, persistence locations, and a triage script.
@@ -58,7 +58,7 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 - [ ] 2026-12-11 — [Case study: containerized simulation environments on a Slurm cluster](../notes/hpc/case-studies/containerized-simulation-environments.md) — A real mentoring project using Apptainer, hybrid MPI, and Open OnDemand.
 - [ ] 2026-12-10 — [Anatomy of an HPC cluster](../notes/hpc/01-foundations/anatomy-of-an-hpc-cluster.md) — Start the HPC learning path: node roles, schedulers, storage tiers, and reading `sinfo`.
 - [ ] 2026-12-06 — [RAIDZ1, ZFS layouts, and traditional RAID](../notes/file-system/disk/raidz1-zfs-layouts.md) — Compare RAIDZ1/2/3 and mirrors, and ZFS against traditional RAID.
-- [ ] 2026-12-01 — [Claude Code setup guide](../notes/applications/claude-code/setup-guide.md) — Configure the default model, theme, and a usage status line.
+- [ ] 2026-12-01 — [Claude Code setup guide](../notes/ai/statusline/claude-code-statusline-guide/claude-code-statusline-guide.md) — Configure the default model, theme, and a usage status line.
 - [ ] 2026-11-29 — [Backup tools quick reference](../notes/backups/backup-tools-quick-reference.md) — Choose and use Restic, Kopia, Borg, Rclone, and Rsync.
 - [ ] 2026-11-25 — [Find deleted open files with lsof](../notes/file-system/disk/deleted-open-files.md) — Use lsof to diagnose disk space held by unlinked files.
 - [ ] 2026-10-03 — [FFmpeg commands](../notes/applications/ffmpeg.md)
