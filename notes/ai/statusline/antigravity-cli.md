@@ -1,7 +1,7 @@
 # Antigravity CLI custom status line: context tokens and quota limits
 
 Added: 2026-12-23
-Topic: applications
+Topic: ai
 Status: to-review
 
 Antigravity CLI (`agy`) pipes live session metadata as JSON on `stdin` to a custom status line script whenever agent state changes. The script in this folder — [agy-statusline.sh](agy-statusline.sh) — renders the active model, workspace directory, Git branch, session context tokens used, and both 5-hour and weekly quota usage percentages with 10-block progress bars. It requires `jq`, `bash`, `awk`, and a UTF-8 terminal.
@@ -41,7 +41,7 @@ Quota bars and percentages change color by utilization:
 
 ```bash
 mkdir -p ~/.local/bin
-cp notes/applications/antigravity-cli/agy-statusline.sh ~/.local/bin/agy-statusline.sh
+cp notes/ai/statusline/agy-statusline.sh ~/.local/bin/agy-statusline.sh
 chmod +x ~/.local/bin/agy-statusline.sh
 ```
 

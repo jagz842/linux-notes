@@ -1,7 +1,7 @@
 # Codex CLI status line configuration
 
 Added: 2026-12-23
-Topic: applications
+Topic: ai
 Status: to-review
 
 Unlike Claude Code and Antigravity CLI, Codex CLI configures its footer status line declaratively in `~/.codex/config.toml` under the `[tui]` table—no external shell script or `jq` dependency is required.
@@ -51,8 +51,8 @@ Instead of editing `~/.codex/config.toml` by hand, run `/statusline` inside an a
 | CLI | Config file | Mechanism | Note |
 | --- | --- | --- | --- |
 | Codex CLI | `~/.codex/config.toml` (`[tui]`) | Built-in `status_line` item list | This page |
-| Antigravity CLI | `~/.gemini/antigravity-cli/settings.json` | Custom script reading JSON on `stdin` via `/statusline` | [Antigravity CLI status line](../antigravity-cli/statusline.md) |
-| Claude Code | `~/.claude/settings.json` | Custom script reading JSON on `stdin` | [Claude Code setup guide](../claude-code/setup-guide.md) |
+| Antigravity CLI | `~/.gemini/antigravity-cli/settings.json` | Custom script reading JSON on `stdin` via `/statusline` | [Antigravity CLI status line](antigravity-cli.md) |
+| Claude Code | `~/.claude/settings.json` | Custom script reading JSON on `stdin` | [Claude Code setup guide](../../applications/claude-code/setup-guide.md) |
 
 ## Quick fixes
 

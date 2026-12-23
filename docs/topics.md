@@ -22,6 +22,7 @@ Choose a topic for concepts, commands, and related guides. Use the destination s
 | [Virtualization and containers](../notes/virtualization/README.md) | Docker, KVM, VirtualBox, Singularity, Vagrant, WSL | `virtualization` |
 | [High-performance computing (HPC)](../notes/hpc/README.md) | Clusters, Slurm, MPI, parallel filesystems, from beginner to advanced | `hpc/<level-folder>` |
 | [Cryptography and cybersecurity](../notes/cryptography/README.md) | Encryption from scratch, PKI, post-quantum cryptography, cryptanalysis, Linux defense | `cryptography/<level-folder>` |
+| [AI](../notes/ai/README.md) | AI CLI tooling, custom status lines, usage tracking | `ai` |
 
 ## More topics
 
