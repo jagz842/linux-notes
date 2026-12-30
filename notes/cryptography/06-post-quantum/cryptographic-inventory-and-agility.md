@@ -116,4 +116,4 @@ sudo update-crypto-policies --set DEFAULT:TEST-PQ   # PQ subpolicy on recent Fed
 - CISA, NSA, and NIST, *Quantum-Readiness: Migration to Post-Quantum Cryptography* (2023): <https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography>
 - CycloneDX CBOM: <https://cyclonedx.org/capabilities/cbom/>
 - SHAttered: <https://shattered.io/>
-- Related: [Post-quantum cryptography and the AI question](post-quantum-cryptography-and-ai.md), [Hash collisions](../07-cryptanalysis/hash-collisions-md5-to-shattered.md)
+- Related: [Cryptographic Bill of Materials (CBOM) for compliance and operations](cryptographic-bill-of-materials-cbom.md), [Post-quantum cryptography and the AI question](post-quantum-cryptography-and-ai.md), [Hash collisions](../07-cryptanalysis/hash-collisions-md5-to-shattered.md)

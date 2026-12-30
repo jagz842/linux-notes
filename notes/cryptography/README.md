@@ -103,6 +103,7 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 - [ML-DSA, SLH-DSA, and post-quantum signatures](06-post-quantum/ml-dsa-slh-dsa-signatures.md)
 - [Hybrid key exchange in TLS and SSH](06-post-quantum/hybrid-key-exchange-tls-ssh.md)
 - [Cryptographic inventory and crypto-agility](06-post-quantum/cryptographic-inventory-and-agility.md)
+- [Cryptographic Bill of Materials (CBOM) for compliance and operations](06-post-quantum/cryptographic-bill-of-materials-cbom.md)
 - [PQC migration planning: NIST IR 8547 and CNSA 2.0](06-post-quantum/pqc-migration-planning.md)
 
 **Level project:** Inventory every key, certificate, and protocol on a test server, then enable hybrid post-quantum key exchange for SSH and nginx and confirm it is negotiated.
@@ -144,6 +145,7 @@ Every note opens with a real incident. These notes collect several at once:
 ## New notes
 
 <!-- new-notes -->
+- [Cryptographic Bill of Materials (CBOM) for compliance and operations](06-post-quantum/cryptographic-bill-of-materials-cbom.md)
 - [CIS Benchmarks and OpenSCAP](08-defending-linux/cis-benchmarks-and-openscap.md)
 - [Incident response on Linux: triage, evidence, and recovery](08-defending-linux/incident-response-on-linux.md)
 - [Intrusion detection with Suricata and Wazuh](08-defending-linux/intrusion-detection-suricata-wazuh.md)
