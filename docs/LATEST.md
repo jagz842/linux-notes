@@ -9,6 +9,11 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [Running Ray across multi-node GPU allocations on Slurm or Kubernetes](../notes/data-engineering/02-distributed-python/ray-on-slurm-and-kubernetes.md) — Slurm vs. KubeRay trade-offs, dynamic port/temp-dir isolation on Slurm, and a KubeRay `RayJob` manifest.
+- [ ] 2027-01-01 — [Ray for AI/ML: Ray Data, Ray Train, Ray Tune, and Ray Serve](../notes/data-engineering/02-distributed-python/ray-for-ai-ml.md) — How Ray Data, Train, Tune, and Serve fit together, plus a runnable Ray Tune ASHA hyperparameter sweep lab.
+- [ ] 2027-01-01 — [Ray Core: tasks, actors, and the object store](../notes/data-engineering/02-distributed-python/ray-core-tasks-actors-object-store.md) — Stateless tasks, stateful actors, Plasma shared memory (`ray.put`), and avoiding sequential `ray.get` loops.
+- [ ] 2027-01-01 — [Running Dask on a Slurm cluster (`dask-jobqueue` and `dask-mpi`)](../notes/data-engineering/02-distributed-python/dask-on-slurm.md) — Elastic `SLURMCluster` vs. static `dask-mpi`, fabric interfaces, `$SLURM_TMPDIR` spill, and dashboard SSH tunneling.
+- [ ] 2027-01-01 — [Dask fundamentals: Arrays, DataFrames, Delayed, and Futures](../notes/data-engineering/02-distributed-python/dask-fundamentals.md) — Dask APIs, schedulers, chunk sizing, lazy task graphs, and local distributed cluster examples.
 - [ ] 2027-01-01 — [Single-node high-speed analytics: DuckDB and Polars (before going distributed)](../notes/data-engineering/01-foundations/single-node-analytics-duckdb-polars.md) — Compare Pandas, Polars, DuckDB, and Spark, plus a reproducible CSV-to-Parquet benchmark lab script.
 - [ ] 2027-01-01 — [Partitioning, shuffling, and data skew](../notes/data-engineering/01-foundations/partitioning-shuffling-and-data-skew.md) — Storage vs. compute partitioning, narrow vs. wide shuffles, broadcast joins, and key salting for skew.
 - [ ] 2027-01-01 — [Object storage (S3, MinIO) vs. HDFS vs. POSIX filesystems](../notes/data-engineering/01-foundations/object-storage-vs-hdfs-vs-posix.md) — Why S3 replaced HDFS, non-atomic renames, MinIO, and querying Parquet over HTTP with DuckDB.

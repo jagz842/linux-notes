@@ -136,7 +136,7 @@ Not yet run on this host (`duckdb`, `polars`, `pyarrow`, and `pandas` are not in
 - **DuckDB is for OLAP (analytics), not OLTP (high-concurrency web apps):** Like SQLite, DuckDB runs in-process with a single writer at a time. Don't use it as a multi-writer transactional backend for a web service—use PostgreSQL for that.
 - **Set DuckDB's `temp_directory` on HPC clusters:** When spilling large queries to disk, point `SET temp_directory = '/tmp/duckdb_spill';` to fast local NVMe (`$TMPDIR`) instead of `/home`.
 - [ ] Run `bench_level1.py` in a Python `venv` (bump `5_000_000` to `50_000_000` if you want a multi-GB CSV) and record the size reduction and speedup.
-- [ ] Level 1 complete! Next: [Level 2: Distributed Python (Dask and Ray)](../README.md#level-2-distributed-python-dask-and-ray).
+- [ ] Level 1 complete! Next: [Dask fundamentals: Arrays, DataFrames, Delayed, and Futures](../02-distributed-python/dask-fundamentals.md).
 
 ## Sources and related notes
 

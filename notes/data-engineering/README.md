@@ -42,11 +42,11 @@ Existing notes in other topics that this track builds on.
 
 ### Level 2: Distributed Python (Dask and Ray)
 
-- Dask fundamentals: Arrays, DataFrames, Delayed, and Futures
-- Running Dask on a Slurm cluster (`dask-jobqueue` and `dask-mpi`)
-- Ray Core: tasks, actors, and the object store
-- Ray for AI/ML: Ray Data, Ray Train, Ray Tune, and Ray Serve
-- Running Ray across multi-node GPU allocations on Slurm or Kubernetes
+- [Dask fundamentals: Arrays, DataFrames, Delayed, and Futures](02-distributed-python/dask-fundamentals.md)
+- [Running Dask on a Slurm cluster (`dask-jobqueue` and `dask-mpi`)](02-distributed-python/dask-on-slurm.md)
+- [Ray Core: tasks, actors, and the object store](02-distributed-python/ray-core-tasks-actors-object-store.md)
+- [Ray for AI/ML: Ray Data, Ray Train, Ray Tune, and Ray Serve](02-distributed-python/ray-for-ai-ml.md)
+- [Running Ray across multi-node GPU allocations on Slurm or Kubernetes](02-distributed-python/ray-on-slurm-and-kubernetes.md)
 
 **Level project:** Scale a Python `xarray`/Pandas pipeline with Dask or a multi-worker hyperparameter sweep with Ray.
 
@@ -80,6 +80,11 @@ Existing notes in other topics that this track builds on.
 ## New notes
 
 <!-- new-notes -->
+- [Running Ray across multi-node GPU allocations on Slurm or Kubernetes](02-distributed-python/ray-on-slurm-and-kubernetes.md)
+- [Ray for AI/ML: Ray Data, Ray Train, Ray Tune, and Ray Serve](02-distributed-python/ray-for-ai-ml.md)
+- [Ray Core: tasks, actors, and the object store](02-distributed-python/ray-core-tasks-actors-object-store.md)
+- [Running Dask on a Slurm cluster (`dask-jobqueue` and `dask-mpi`)](02-distributed-python/dask-on-slurm.md)
+- [Dask fundamentals: Arrays, DataFrames, Delayed, and Futures](02-distributed-python/dask-fundamentals.md)
 - [Single-node high-speed analytics: DuckDB and Polars (before going distributed)](01-foundations/single-node-analytics-duckdb-polars.md)
 - [Partitioning, shuffling, and data skew](01-foundations/partitioning-shuffling-and-data-skew.md)
 - [Object storage (S3, MinIO) vs. HDFS vs. POSIX filesystems](01-foundations/object-storage-vs-hdfs-vs-posix.md)
