@@ -33,10 +33,10 @@ Existing notes in other topics that this track builds on.
 ### Level 1: Foundations and data formats
 
 - [Big Data and AI frameworks vs. HPC: Spark, Dask, and Ray](01-foundations/big-data-vs-hpc-spark-dask-ray.md)
-- Row-oriented vs. columnar storage: CSV, JSON, Parquet, and Apache Arrow
-- Object storage (S3, MinIO) vs. HDFS vs. POSIX filesystems
-- Partitioning, shuffling, and data skew
-- Single-node high-speed analytics: DuckDB and Polars (before going distributed)
+- [Row-oriented vs. columnar storage: CSV, JSON, Parquet, and Apache Arrow](01-foundations/row-vs-columnar-storage-parquet-arrow.md)
+- [Object storage (S3, MinIO) vs. HDFS vs. POSIX filesystems](01-foundations/object-storage-vs-hdfs-vs-posix.md)
+- [Partitioning, shuffling, and data skew](01-foundations/partitioning-shuffling-and-data-skew.md)
+- [Single-node high-speed analytics: DuckDB and Polars (before going distributed)](01-foundations/single-node-analytics-duckdb-polars.md)
 
 **Level project:** Convert a multi-gigabyte CSV dataset to partitioned Parquet and benchmark queries in DuckDB/Polars vs. Pandas.
 
@@ -80,4 +80,8 @@ Existing notes in other topics that this track builds on.
 ## New notes
 
 <!-- new-notes -->
+- [Single-node high-speed analytics: DuckDB and Polars (before going distributed)](01-foundations/single-node-analytics-duckdb-polars.md)
+- [Partitioning, shuffling, and data skew](01-foundations/partitioning-shuffling-and-data-skew.md)
+- [Object storage (S3, MinIO) vs. HDFS vs. POSIX filesystems](01-foundations/object-storage-vs-hdfs-vs-posix.md)
+- [Row-oriented vs. columnar storage: CSV, JSON, Parquet, and Apache Arrow](01-foundations/row-vs-columnar-storage-parquet-arrow.md)
 - [Big Data and AI frameworks vs. HPC: Spark, Dask, and Ray](01-foundations/big-data-vs-hpc-spark-dask-ray.md)

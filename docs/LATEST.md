@@ -9,6 +9,10 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [Single-node high-speed analytics: DuckDB and Polars (before going distributed)](../notes/data-engineering/01-foundations/single-node-analytics-duckdb-polars.md) — Compare Pandas, Polars, DuckDB, and Spark, plus a reproducible CSV-to-Parquet benchmark lab script.
+- [ ] 2027-01-01 — [Partitioning, shuffling, and data skew](../notes/data-engineering/01-foundations/partitioning-shuffling-and-data-skew.md) — Storage vs. compute partitioning, narrow vs. wide shuffles, broadcast joins, and key salting for skew.
+- [ ] 2027-01-01 — [Object storage (S3, MinIO) vs. HDFS vs. POSIX filesystems](../notes/data-engineering/01-foundations/object-storage-vs-hdfs-vs-posix.md) — Why S3 replaced HDFS, non-atomic renames, MinIO, and querying Parquet over HTTP with DuckDB.
+- [ ] 2027-01-01 — [Row-oriented vs. columnar storage: CSV, JSON, Parquet, and Apache Arrow](../notes/data-engineering/01-foundations/row-vs-columnar-storage-parquet-arrow.md) — Column pruning, row-group predicate pushdown, Parquet vs. Arrow, and Zstd vs. Snappy compression.
 - [ ] 2027-01-01 — [Big Data and AI frameworks vs. HPC: Spark, Dask, and Ray](../notes/data-engineering/01-foundations/big-data-vs-hpc-spark-dask-ray.md) — Start the data engineering path: compare MPI/HPC against Dask, Ray, and Spark, and see how Dask/Ray run on Slurm.
 - [ ] 2027-01-01 — [Storage tiers: home, project, and scratch](../notes/hpc/02-using-a-cluster/storage-tiers-home-project-scratch.md) — Home/project/scratch/`$TMPDIR` tiers, space vs. inode quotas, staging small files, and the Level 2 Slurm VM lab.
 - [ ] 2027-01-01 — [Monitoring and accounting with `squeue`, `sacct`, and `seff`](../notes/hpc/02-using-a-cluster/monitoring-and-accounting-squeue-sacct-seff.md) — Live monitoring (`squeue`, `sstat`), historical accounting (`sacct`, `ExitCode`), and right-sizing jobs with `seff`.

@@ -104,7 +104,7 @@ Conceptual comparison and illustrative Slurm+Ray launch pattern based on officia
 
 - **Distributed overhead can be slower than single-node code:** Serialization, network shuffles, and scheduler overhead mean a 5 GB dataset is almost always faster in DuckDB/Polars on one machine than in Spark or Dask across four nodes.
 - **Avoid running Spark directly on Lustre/NFS for shuffle storage:** Always point Spark's `spark.local.dir` (and Dask's spill directory) to fast node-local NVMe (`$TMPDIR`), never `/home` or shared NFS.
-- [ ] Decide whether to continue through [HPC Level 3](../../hpc/README.md#level-3-parallel-programming) first or explore [Level 1 data formats](../README.md#level-1-foundations-and-data-formats) next.
+- [ ] Next: [Row-oriented vs. columnar storage: CSV, JSON, Parquet, and Apache Arrow](row-vs-columnar-storage-parquet-arrow.md).
 
 ## Sources and related notes
 
