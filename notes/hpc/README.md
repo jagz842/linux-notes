@@ -36,10 +36,10 @@ The Linux skills HPC assumes. These are existing notes in other topics.
 ### Level 1: Foundations
 
 - [Anatomy of an HPC cluster](01-foundations/anatomy-of-an-hpc-cluster.md)
-- Types of parallelism: task, data, shared memory, distributed memory
-- Amdahl's law and Gustafson's law
-- Measuring performance: FLOPS, bandwidth, latency, and the Top500 list
-- CPU architecture for HPC: cores, sockets, caches, SIMD, NUMA
+- [Types of parallelism: task, data, shared memory, and distributed memory](01-foundations/types-of-parallelism.md)
+- [Amdahl's law and Gustafson's law](01-foundations/amdahls-law-and-gustafsons-law.md)
+- [Measuring performance: FLOPS, bandwidth, latency, and the Top500 list](01-foundations/measuring-performance-flops-bandwidth-latency.md)
+- [CPU architecture for HPC: cores, sockets, caches, SIMD, and NUMA](01-foundations/cpu-architecture-for-hpc.md)
 
 **Level project:** Inspect a machine's CPUs, memory, and NUMA layout with `lscpu`, `numactl --hardware`, and `free`, and describe it the way a cluster's documentation would.
 
@@ -111,5 +111,9 @@ Real projects, linked to the levels they draw on.
 ## New notes
 
 <!-- new-notes -->
+- [CPU architecture for HPC: cores, sockets, caches, SIMD, and NUMA](01-foundations/cpu-architecture-for-hpc.md)
+- [Measuring performance: FLOPS, bandwidth, latency, and the Top500 list](01-foundations/measuring-performance-flops-bandwidth-latency.md)
+- [Amdahl's law and Gustafson's law](01-foundations/amdahls-law-and-gustafsons-law.md)
+- [Types of parallelism: task, data, shared memory, and distributed memory](01-foundations/types-of-parallelism.md)
 - [Case study: containerized simulation environments on a Slurm cluster](case-studies/containerized-simulation-environments.md)
 - [Anatomy of an HPC cluster](01-foundations/anatomy-of-an-hpc-cluster.md)

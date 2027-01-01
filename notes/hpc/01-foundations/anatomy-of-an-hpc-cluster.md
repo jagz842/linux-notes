@@ -122,7 +122,7 @@ Not yet tested on a real cluster. The commands and the `sinfo` column meanings c
 - Compiling large projects on a login node can also be restricted. Some sites ask you to use an interactive job instead.
 - Scratch is not backed up. Copy results you need to keep to project or home storage.
 - [ ] Find out which scheduler and storage layout a real cluster you can access uses, and record it.
-- [ ] Next: [Types of parallelism](../README.md#level-1-foundations).
+- [ ] Next: [Types of parallelism](types-of-parallelism.md).
 
 ## Sources and related notes
 

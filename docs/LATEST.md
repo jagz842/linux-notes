@@ -9,6 +9,10 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [CPU architecture for HPC: cores, sockets, caches, SIMD, and NUMA](../notes/hpc/01-foundations/cpu-architecture-for-hpc.md) — Hardware hierarchy, cache locality, NUMA first-touch, and a tested `lscpu`/`numactl`/`free` lab walkthrough.
+- [ ] 2027-01-01 — [Measuring performance: FLOPS, bandwidth, latency, and the Top500 list](../notes/hpc/01-foundations/measuring-performance-flops-bandwidth-latency.md) — Peak FLOPS math, the Roofline model, and comparing HPL (Top500), HPCG, Green500, and IO500.
+- [ ] 2027-01-01 — [Amdahl's law and Gustafson's law](../notes/hpc/01-foundations/amdahls-law-and-gustafsons-law.md) — Strong versus weak scaling, parallel efficiency, and a Python script to compute speedup ceilings.
+- [ ] 2027-01-01 — [Types of parallelism: task, data, shared memory, and distributed memory](../notes/hpc/01-foundations/types-of-parallelism.md) — Workload patterns, memory models, Flynn's taxonomy, and oversubscription/false-sharing pitfalls.
 - [ ] 2026-12-30 — [Cryptographic Bill of Materials (CBOM) for compliance and operations](../notes/cryptography/06-post-quantum/cryptographic-bill-of-materials-cbom.md) — CycloneDX 1.6 CBOM structure, compliance crosswalk, five-layer audit checklist, and reusable Markdown templates.
 - [ ] 2026-12-23 — [Codex CLI status line configuration](../notes/ai/statusline/codex-statusline-guide/codex-statusline-guide.md) — Configure `[tui]` in `config.toml` to show model with reasoning, project name, 5-hour/weekly limits, and used tokens.
 - [ ] 2026-12-23 — [Antigravity CLI custom status line](../notes/ai/statusline/agy-statusline-guide/agy-statusline-guide.md) — Configure a status line script showing session context tokens used, 5-hour limit %, and weekly limit %.
