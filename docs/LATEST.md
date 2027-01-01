@@ -9,6 +9,13 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [Foundations index](../notes/cryptography/01-foundations/README.md) — Added a folder index linking all existing notes.
+- [ ] 2027-01-01 — [Symmetric encryption index](../notes/cryptography/02-symmetric/README.md) — Added a folder index linking all existing notes.
+- [ ] 2027-01-01 — [Hashing, MACs, and passwords index](../notes/cryptography/03-hashing/README.md) — Added a folder index linking all existing notes.
+- [ ] 2027-01-01 — [Protocols and PKI index](../notes/cryptography/05-protocols-pki/README.md) — Added a folder index linking all existing notes.
+- [ ] 2027-01-01 — [Post-quantum cryptography index](../notes/cryptography/06-post-quantum/README.md) — Added a folder index linking all existing notes.
+- [ ] 2027-01-01 — [Cryptanalysis and attacks index](../notes/cryptography/07-cryptanalysis/README.md) — Added a folder index linking all existing notes.
+- [ ] 2027-01-01 — [Defending Linux systems index](../notes/cryptography/08-defending-linux/README.md) — Added a folder index linking all existing notes.
 - [ ] 2027-01-01 — [Public-key cryptography index](../notes/cryptography/04-public-key/README.md) — Added a reading order for the public-key notes and links to protocols, post-quantum key exchange, and hybrids.
 - [ ] 2027-01-01 — [GPU computing basics with CUDA](../notes/hpc/03-parallel-programming/gpu-computing-basics-cuda.md) — Expanded with live RTX 2080 SUPER (`sm_75`) benchmarks: PCIe transfer vs. kernel time (pageable vs. pinned) and coalesced vs. strided GDDR6 bandwidth (28× drop at stride 32).
 - [ ] 2027-01-01 — [OpenMP basics](../notes/hpc/03-parallel-programming/openmp-basics.md) — Expanded with live 18-core/36-thread i9-10980XE measurements: data-race corruption, 1–36 thread scaling, false-sharing padding (1.53×), and `static` vs. `dynamic`/`guided` scheduling.

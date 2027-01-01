@@ -15,6 +15,17 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ## How this section is organized
 
+| Level | Folder index |
+| --- | --- |
+| 1 | [Foundations](01-foundations/README.md) |
+| 2 | [Symmetric encryption](02-symmetric/README.md) |
+| 3 | [Hashing, MACs, and passwords](03-hashing/README.md) |
+| 4 | [Public-key cryptography](04-public-key/README.md) |
+| 5 | [Protocols and PKI](05-protocols-pki/README.md) |
+| 6 | [Post-quantum cryptography](06-post-quantum/README.md) |
+| 7 | [Cryptanalysis and attacks](07-cryptanalysis/README.md) |
+| 8 | [Defending Linux systems](08-defending-linux/README.md) |
+
 - Notes for each level live in their own folder, such as `01-foundations/`. A folder appears when its first note is written.
 - The roadmap below lists every planned topic. A plain-text item is not written yet; a link is a written note.
 - Create a note with the helper, giving the level folder as the destination:
