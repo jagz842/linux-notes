@@ -9,6 +9,7 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [Public-key cryptography index](../notes/cryptography/04-public-key/README.md) — Added a reading order for the public-key notes and links to protocols, post-quantum key exchange, and hybrids.
 - [ ] 2027-01-01 — [GPU computing basics with CUDA](../notes/hpc/03-parallel-programming/gpu-computing-basics-cuda.md) — Expanded with live RTX 2080 SUPER (`sm_75`) benchmarks: PCIe transfer vs. kernel time (pageable vs. pinned) and coalesced vs. strided GDDR6 bandwidth (28× drop at stride 32).
 - [ ] 2027-01-01 — [OpenMP basics](../notes/hpc/03-parallel-programming/openmp-basics.md) — Expanded with live 18-core/36-thread i9-10980XE measurements: data-race corruption, 1–36 thread scaling, false-sharing padding (1.53×), and `static` vs. `dynamic`/`guided` scheduling.
 - [ ] 2027-01-01 — [Compilers and optimization flags for HPC](../notes/hpc/03-parallel-programming/compilers-and-optimization-flags.md) — Expanded with live GCC 13.3.0 Cascade Lake benchmarks: memory-bound SAXPY vs. L2-resident dot product, `-ffast-math` 3.8× reduction speedup and `isnan(NAN)` breakage.

@@ -72,6 +72,8 @@ Both point to the same skill: knowing which cryptography your systems use, why, 
 
 ### Level 4: Public-key cryptography
 
+[Public-key notes index](04-public-key/README.md)
+
 - [Diffie-Hellman and ECDH key exchange](04-public-key/diffie-hellman-and-ecdh.md)
 - [RSA: keys, encryption, signatures, and padding](04-public-key/rsa.md)
 - [Elliptic curves: P-256, X25519, and Ed25519](04-public-key/elliptic-curves.md)
