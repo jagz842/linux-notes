@@ -146,7 +146,7 @@ Tested `lscpu`, `numactl --hardware`, and `free -h` on Ubuntu 24.04.5 LTS (`x86_
 - **Cache sizes in `lscpu`:** Recent `util-linux` versions display the **sum** across all instances (e.g., `L1d: 576 KiB (18 instances)`), not the per-core size. Divide by the instance count to get the per-core cache.
 - **Logical CPU numbering varies:** On some systems, sibling hyperthreads on Core 0 are `(0, 1)`; on others, they are `(0, 18)`. Check with `lscpu -e` or `lstopo` (`hwloc`) before hardcoding CPU lists.
 - [ ] Run `lscpu -e` (and `lstopo-no-graphics` if `hwloc` is installed) to see which logical CPUs share a physical core.
-- [ ] Level 1 complete! Next: [Level 2: Using a cluster](../README.md#level-2-using-a-cluster).
+- [ ] Level 1 complete! Next: [Connecting to a login node and transferring data](../02-using-a-cluster/connecting-and-transferring-data.md).
 
 ## Sources and related notes
 

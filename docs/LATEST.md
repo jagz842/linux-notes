@@ -9,6 +9,14 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [Storage tiers: home, project, and scratch](../notes/hpc/02-using-a-cluster/storage-tiers-home-project-scratch.md) — Home/project/scratch/`$TMPDIR` tiers, space vs. inode quotas, staging small files, and the Level 2 Slurm VM lab.
+- [ ] 2027-01-01 — [Monitoring and accounting with `squeue`, `sacct`, and `seff`](../notes/hpc/02-using-a-cluster/monitoring-and-accounting-squeue-sacct-seff.md) — Live monitoring (`squeue`, `sstat`), historical accounting (`sacct`, `ExitCode`), and right-sizing jobs with `seff`.
+- [ ] 2027-01-01 — [Job arrays](../notes/hpc/02-using-a-cluster/job-arrays.md) — `--array` syntax, concurrency throttling (`%N`), manifest-driven scripts, and managing array tasks.
+- [ ] 2027-01-01 — [Interactive jobs with `srun` and `salloc`](../notes/hpc/02-using-a-cluster/interactive-jobs-srun-salloc.md) — Interactive CPU/GPU shells with `--pty`, attaching to live jobs (`--overlap`), and avoiding idle-allocation traps.
+- [ ] 2027-01-01 — [Slurm job scripts with `sbatch`](../notes/hpc/02-using-a-cluster/slurm-job-scripts-sbatch.md) — `#SBATCH` directives, matching resource requests to workloads, `--test-only`, and `--dependency` chaining.
+- [ ] 2027-01-01 — [Introduction to Slurm: partitions, jobs, and states](../notes/hpc/02-using-a-cluster/introduction-to-slurm.md) — Slurm concepts, job state/pending reason tables, fair-share scheduling, and backfilling.
+- [ ] 2027-01-01 — [Environment modules and Lmod](../notes/hpc/02-using-a-cluster/environment-modules-and-lmod.md) — Module hierarchy, `module spider` vs. `module avail`, and pinning versions in job scripts.
+- [ ] 2027-01-01 — [Connecting to a login node and transferring data](../notes/hpc/02-using-a-cluster/connecting-and-transferring-data.md) — SSH `ControlMaster` config, DTNs, `rsync -avhP` vs. `scp`/Globus, and packing small files.
 - [ ] 2027-01-01 — [CPU architecture for HPC: cores, sockets, caches, SIMD, and NUMA](../notes/hpc/01-foundations/cpu-architecture-for-hpc.md) — Hardware hierarchy, cache locality, NUMA first-touch, and a tested `lscpu`/`numactl`/`free` lab walkthrough.
 - [ ] 2027-01-01 — [Measuring performance: FLOPS, bandwidth, latency, and the Top500 list](../notes/hpc/01-foundations/measuring-performance-flops-bandwidth-latency.md) — Peak FLOPS math, the Roofline model, and comparing HPL (Top500), HPCG, Green500, and IO500.
 - [ ] 2027-01-01 — [Amdahl's law and Gustafson's law](../notes/hpc/01-foundations/amdahls-law-and-gustafsons-law.md) — Strong versus weak scaling, parallel efficiency, and a Python script to compute speedup ceilings.

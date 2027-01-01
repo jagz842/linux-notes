@@ -45,14 +45,14 @@ The Linux skills HPC assumes. These are existing notes in other topics.
 
 ### Level 2: Using a cluster
 
-- Connecting to a login node and transferring data
-- Environment modules and Lmod
-- Introduction to Slurm: partitions, jobs, and states
-- Slurm job scripts with `sbatch`
-- Interactive jobs with `srun` and `salloc`
-- Job arrays
-- Monitoring and accounting with `squeue`, `sacct`, and `seff`
-- Storage tiers: home, project, and scratch
+- [Connecting to a login node and transferring data](02-using-a-cluster/connecting-and-transferring-data.md)
+- [Environment modules and Lmod](02-using-a-cluster/environment-modules-and-lmod.md)
+- [Introduction to Slurm: partitions, jobs, and states](02-using-a-cluster/introduction-to-slurm.md)
+- [Slurm job scripts with `sbatch`](02-using-a-cluster/slurm-job-scripts-sbatch.md)
+- [Interactive jobs with `srun` and `salloc`](02-using-a-cluster/interactive-jobs-srun-salloc.md)
+- [Job arrays](02-using-a-cluster/job-arrays.md)
+- [Monitoring and accounting with `squeue`, `sacct`, and `seff`](02-using-a-cluster/monitoring-and-accounting-squeue-sacct-seff.md)
+- [Storage tiers: home, project, and scratch](02-using-a-cluster/storage-tiers-home-project-scratch.md)
 
 **Level project:** Install Slurm on a single VM and run batch, interactive, and array jobs.
 
@@ -111,6 +111,14 @@ Real projects, linked to the levels they draw on.
 ## New notes
 
 <!-- new-notes -->
+- [Storage tiers: home, project, and scratch](02-using-a-cluster/storage-tiers-home-project-scratch.md)
+- [Monitoring and accounting with `squeue`, `sacct`, and `seff`](02-using-a-cluster/monitoring-and-accounting-squeue-sacct-seff.md)
+- [Job arrays](02-using-a-cluster/job-arrays.md)
+- [Interactive jobs with `srun` and `salloc`](02-using-a-cluster/interactive-jobs-srun-salloc.md)
+- [Slurm job scripts with `sbatch`](02-using-a-cluster/slurm-job-scripts-sbatch.md)
+- [Introduction to Slurm: partitions, jobs, and states](02-using-a-cluster/introduction-to-slurm.md)
+- [Environment modules and Lmod](02-using-a-cluster/environment-modules-and-lmod.md)
+- [Connecting to a login node and transferring data](02-using-a-cluster/connecting-and-transferring-data.md)
 - [CPU architecture for HPC: cores, sockets, caches, SIMD, and NUMA](01-foundations/cpu-architecture-for-hpc.md)
 - [Measuring performance: FLOPS, bandwidth, latency, and the Top500 list](01-foundations/measuring-performance-flops-bandwidth-latency.md)
 - [Amdahl's law and Gustafson's law](01-foundations/amdahls-law-and-gustafsons-law.md)
