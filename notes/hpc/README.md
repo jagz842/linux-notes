@@ -98,6 +98,7 @@ The Linux skills HPC assumes. These are existing notes in other topics.
 - Workflow managers: Snakemake and Nextflow
 - HPC in the cloud
 - Slurm compared with Kubernetes for batch workloads
+- Distributed Python and Big Data frameworks (Dask, Ray, Spark): see [Data engineering and distributed computing](../data-engineering/README.md) and [Big Data and AI frameworks vs. HPC](../data-engineering/01-foundations/big-data-vs-hpc-spark-dask-ray.md)
 - Securing a multi-user cluster
 
 **Level project:** Run a containerized GPU or MPI workload through Slurm.

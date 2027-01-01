@@ -21,6 +21,7 @@ Choose a topic for concepts, commands, and related guides. Use the destination s
 | [Monitoring and troubleshooting](../notes/monitoring/README.md) | System performance, disk usage, logs, file changes | `monitoring` |
 | [Virtualization and containers](../notes/virtualization/README.md) | Docker, KVM, VirtualBox, Singularity, Vagrant, WSL | `virtualization` |
 | [High-performance computing (HPC)](../notes/hpc/README.md) | Clusters, Slurm, MPI, parallel filesystems, from beginner to advanced | `hpc/<level-folder>` |
+| [Data engineering and distributed computing](../notes/data-engineering/README.md) | Spark, Dask, Ray, Parquet, Kafka, lakehouses, and orchestration | `data-engineering/<level-folder>` |
 | [Cryptography and cybersecurity](../notes/cryptography/README.md) | Encryption from scratch, PKI, post-quantum cryptography, cryptanalysis, Linux defense | `cryptography/<level-folder>` |
 | [AI](../notes/ai/README.md) | AI CLI tooling, custom status lines, usage tracking | `ai` |
 

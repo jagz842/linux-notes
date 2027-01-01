@@ -9,6 +9,7 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [Big Data and AI frameworks vs. HPC: Spark, Dask, and Ray](../notes/data-engineering/01-foundations/big-data-vs-hpc-spark-dask-ray.md) — Start the data engineering path: compare MPI/HPC against Dask, Ray, and Spark, and see how Dask/Ray run on Slurm.
 - [ ] 2027-01-01 — [Storage tiers: home, project, and scratch](../notes/hpc/02-using-a-cluster/storage-tiers-home-project-scratch.md) — Home/project/scratch/`$TMPDIR` tiers, space vs. inode quotas, staging small files, and the Level 2 Slurm VM lab.
 - [ ] 2027-01-01 — [Monitoring and accounting with `squeue`, `sacct`, and `seff`](../notes/hpc/02-using-a-cluster/monitoring-and-accounting-squeue-sacct-seff.md) — Live monitoring (`squeue`, `sstat`), historical accounting (`sacct`, `ExitCode`), and right-sizing jobs with `seff`.
 - [ ] 2027-01-01 — [Job arrays](../notes/hpc/02-using-a-cluster/job-arrays.md) — `--array` syntax, concurrency throttling (`%N`), manifest-driven scripts, and managing array tasks.
