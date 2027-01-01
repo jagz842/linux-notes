@@ -173,7 +173,7 @@ What to verify in the Spark UI (`http://localhost:4040`):
 - **Small files explosion on S3/Parquet writes:** Writing 200 shuffle partitions × 30 `partitionBy` dates creates 6,000 tiny Parquet files. Use `.repartition("event_date")` or `coalesce()` before `.write.parquet(...)` to target ~128–256 MB per output file.
 - **Kubernetes RBAC for the driver pod:** The driver pod needs a Kubernetes `ServiceAccount` with permission to `create`, `get`, `list`, `watch`, and `delete` executor pods in its namespace.
 - [ ] Run `log_pipeline.py` in Docker with `HOLD_UI=1` and inspect the DAG in the Spark UI.
-- [ ] Level 3 complete! Next: [Level 4: Streaming and messaging](../README.md#level-4-streaming-and-messaging).
+- [ ] Level 3 complete! Next: [Batch vs. stream processing: event time, watermarks, and windows](../04-streaming-and-messaging/batch-vs-stream-processing-windows-watermarks.md).
 
 ## Sources and related notes
 

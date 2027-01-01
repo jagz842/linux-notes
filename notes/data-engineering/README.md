@@ -62,24 +62,31 @@ Existing notes in other topics that this track builds on.
 
 ### Level 4: Streaming and messaging
 
-- Batch vs. stream processing: event time, watermarks, and windows
-- Apache Kafka architecture: topics, partitions, consumer groups, and offsets
-- Spark Structured Streaming and Apache Flink basics
+- [Batch vs. stream processing: event time, watermarks, and windows](04-streaming-and-messaging/batch-vs-stream-processing-windows-watermarks.md)
+- [Apache Kafka architecture: topics, partitions, consumer groups, and offsets](04-streaming-and-messaging/apache-kafka-architecture.md)
+- [Spark Structured Streaming and Apache Flink basics](04-streaming-and-messaging/spark-structured-streaming-and-flink.md)
 
 **Level project:** Produce synthetic sensor events into a local Kafka container and compute rolling 1-minute averages in a streaming consumer.
 
 ### Level 5: Lakehouse, orchestration, and operations
 
-- Open table formats: Apache Iceberg and Delta Lake (ACID, time travel, schema evolution)
-- Workflow orchestration: Apache Airflow, Dagster, and Prefect
-- Data quality, lineage, and observability
-- Deploying data platforms on Kubernetes vs. cloud managed services
+- [Open table formats: Apache Iceberg and Delta Lake (ACID, time travel, schema evolution)](05-lakehouse-and-operations/open-table-formats-iceberg-and-delta.md)
+- [Workflow orchestration: Apache Airflow, Dagster, and Prefect](05-lakehouse-and-operations/workflow-orchestration-airflow-dagster-prefect.md)
+- [Data quality, lineage, and observability](05-lakehouse-and-operations/data-quality-lineage-and-observability.md)
+- [Deploying data platforms on Kubernetes vs. cloud managed services](05-lakehouse-and-operations/data-platforms-kubernetes-vs-cloud-managed.md)
 
 **Level project:** Build an orchestrated pipeline (Airflow or Prefect) that loads data into an Iceberg/Delta table with automated quality checks.
 
 ## New notes
 
 <!-- new-notes -->
+- [Deploying data platforms on Kubernetes vs. cloud managed services](05-lakehouse-and-operations/data-platforms-kubernetes-vs-cloud-managed.md)
+- [Data quality, lineage, and observability](05-lakehouse-and-operations/data-quality-lineage-and-observability.md)
+- [Workflow orchestration: Apache Airflow, Dagster, and Prefect](05-lakehouse-and-operations/workflow-orchestration-airflow-dagster-prefect.md)
+- [Open table formats: Apache Iceberg and Delta Lake (ACID, time travel, schema evolution)](05-lakehouse-and-operations/open-table-formats-iceberg-and-delta.md)
+- [Spark Structured Streaming and Apache Flink basics](04-streaming-and-messaging/spark-structured-streaming-and-flink.md)
+- [Apache Kafka architecture: topics, partitions, consumer groups, and offsets](04-streaming-and-messaging/apache-kafka-architecture.md)
+- [Batch vs. stream processing: event time, watermarks, and windows](04-streaming-and-messaging/batch-vs-stream-processing-windows-watermarks.md)
 - [Deploying Spark: standalone, YARN, and Kubernetes](03-apache-spark/deploying-spark-standalone-yarn-kubernetes.md)
 - [PySpark performance: avoiding Python UDF bottlenecks with Arrow/Pandas UDFs](03-apache-spark/pyspark-performance-and-arrow-udfs.md)
 - [Joins, shuffles, broadcast variables, and memory tuning](03-apache-spark/spark-joins-shuffles-and-memory-tuning.md)
