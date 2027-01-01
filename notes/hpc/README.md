@@ -58,36 +58,36 @@ The Linux skills HPC assumes. These are existing notes in other topics.
 
 ### Level 3: Parallel programming
 
-- Compilers and optimization flags for HPC
-- OpenMP basics
-- MPI basics with Open MPI and MPICH
-- Hybrid MPI and OpenMP jobs
-- GPU computing basics with CUDA
-- Building scientific software with Spack and EasyBuild
+- [Compilers and optimization flags for HPC](03-parallel-programming/compilers-and-optimization-flags.md)
+- [OpenMP basics](03-parallel-programming/openmp-basics.md)
+- [MPI basics with Open MPI and MPICH](03-parallel-programming/mpi-basics-open-mpi-mpich.md)
+- [Hybrid MPI and OpenMP jobs](03-parallel-programming/hybrid-mpi-and-openmp-jobs.md)
+- [GPU computing basics with CUDA](03-parallel-programming/gpu-computing-basics-cuda.md)
+- [Building scientific software with Spack and EasyBuild](03-parallel-programming/building-scientific-software-spack-easybuild.md)
 
 **Level project:** Run an MPI program across two or more VMs through Slurm.
 
 ### Level 4: Performance
 
-- Process binding, CPU affinity, and NUMA
-- Profiling with `perf` and NVIDIA Nsight
-- Strong and weak scaling studies
-- Benchmarks: HPL, HPCG, STREAM, and the OSU micro-benchmarks
+- [Process binding, CPU affinity, and NUMA](04-performance/process-binding-cpu-affinity-numa.md)
+- [Profiling with `perf` and NVIDIA Nsight](04-performance/profiling-perf-and-nvidia-nsight.md)
+- [Strong and weak scaling studies](04-performance/strong-and-weak-scaling-studies.md)
+- [Benchmarks: HPL, HPCG, STREAM, and the OSU micro-benchmarks](04-performance/benchmarks-hpl-hpcg-stream-osu.md)
 
 **Level project:** Measure strong scaling of an MPI program and explain where it stops improving.
 
 ### Level 5: Cluster administration
 
-- Cluster provisioning with Warewulf or xCAT
-- Slurm administration: munge, slurmctld, slurmd, and slurmdbd
-- Slurm partitions, QOS, and fair-share scheduling
-- Shared storage with NFS
-- Parallel filesystems: Lustre, BeeGFS, and IBM Storage Scale (GPFS)
-- High-speed networking: InfiniBand and RDMA
-- Central identity with LDAP
-- Time synchronization with chrony, and why Slurm depends on it
-- Web access to the cluster with Open OnDemand
-- Cluster monitoring with Prometheus and Grafana
+- [Cluster provisioning with Warewulf or xCAT](05-cluster-administration/cluster-provisioning-warewulf-xcat.md)
+- [Slurm administration: munge, slurmctld, slurmd, and slurmdbd](05-cluster-administration/slurm-administration-munge-daemons.md)
+- [Slurm partitions, QOS, and fair-share scheduling](05-cluster-administration/slurm-partitions-qos-fair-share.md)
+- [Shared storage with NFS](05-cluster-administration/shared-storage-with-nfs.md)
+- [Parallel filesystems: Lustre, BeeGFS, and IBM Storage Scale (GPFS)](05-cluster-administration/parallel-filesystems-lustre-beegfs-gpfs.md)
+- [High-speed networking: InfiniBand and RDMA](05-cluster-administration/high-speed-networking-infiniband-rdma.md)
+- [Central identity with LDAP](05-cluster-administration/central-identity-with-ldap.md)
+- [Time synchronization with chrony, and why Slurm depends on it](05-cluster-administration/time-synchronization-chrony-slurm.md)
+- [Web access to the cluster with Open OnDemand](05-cluster-administration/web-access-open-ondemand.md)
+- [Cluster monitoring with Prometheus and Grafana](05-cluster-administration/cluster-monitoring-prometheus-grafana.md)
 
 **Level project:** Provision a head node and compute nodes, with shared storage and Slurm accounting.
 
@@ -95,11 +95,11 @@ The Linux skills HPC assumes. These are existing notes in other topics.
 
 - Containers on clusters: see [Singularity containers](../virtualization/singularity/README.md) and [GPU in a Singularity container](../virtualization/singularity/gpu_in_singularity_container.md)
 - GPU clusters and Multi-Instance GPU (MIG): see [NVIDIA A100](../kernel/gpu/Nvidia-A100.md) and [NVIDIA GPU brands](../kernel/gpu/NVIDIA_GPU_brands.md)
-- Workflow managers: Snakemake and Nextflow
-- HPC in the cloud
-- Slurm compared with Kubernetes for batch workloads
+- [Workflow managers: Snakemake and Nextflow](06-advanced/workflow-managers-snakemake-nextflow.md)
+- [HPC in the cloud](06-advanced/hpc-in-the-cloud.md)
+- [Slurm compared with Kubernetes for batch workloads](06-advanced/slurm-vs-kubernetes-batch-workloads.md)
 - Distributed Python and Big Data frameworks (Dask, Ray, Spark): see [Data engineering and distributed computing](../data-engineering/README.md) and [Big Data and AI frameworks vs. HPC](../data-engineering/01-foundations/big-data-vs-hpc-spark-dask-ray.md)
-- Securing a multi-user cluster
+- [Securing a multi-user cluster](06-advanced/securing-a-multi-user-cluster.md)
 
 **Level project:** Run a containerized GPU or MPI workload through Slurm.
 
@@ -112,6 +112,30 @@ Real projects, linked to the levels they draw on.
 ## New notes
 
 <!-- new-notes -->
+- [Securing a multi-user cluster](06-advanced/securing-a-multi-user-cluster.md)
+- [Slurm compared with Kubernetes for batch workloads](06-advanced/slurm-vs-kubernetes-batch-workloads.md)
+- [HPC in the cloud](06-advanced/hpc-in-the-cloud.md)
+- [Workflow managers: Snakemake and Nextflow](06-advanced/workflow-managers-snakemake-nextflow.md)
+- [Cluster monitoring with Prometheus and Grafana](05-cluster-administration/cluster-monitoring-prometheus-grafana.md)
+- [Web access to the cluster with Open OnDemand](05-cluster-administration/web-access-open-ondemand.md)
+- [Time synchronization with chrony, and why Slurm depends on it](05-cluster-administration/time-synchronization-chrony-slurm.md)
+- [Central identity with LDAP](05-cluster-administration/central-identity-with-ldap.md)
+- [High-speed networking: InfiniBand and RDMA](05-cluster-administration/high-speed-networking-infiniband-rdma.md)
+- [Parallel filesystems: Lustre, BeeGFS, and IBM Storage Scale (GPFS)](05-cluster-administration/parallel-filesystems-lustre-beegfs-gpfs.md)
+- [Shared storage with NFS](05-cluster-administration/shared-storage-with-nfs.md)
+- [Slurm partitions, QOS, and fair-share scheduling](05-cluster-administration/slurm-partitions-qos-fair-share.md)
+- [Slurm administration: munge, slurmctld, slurmd, and slurmdbd](05-cluster-administration/slurm-administration-munge-daemons.md)
+- [Cluster provisioning with Warewulf or xCAT](05-cluster-administration/cluster-provisioning-warewulf-xcat.md)
+- [Benchmarks: HPL, HPCG, STREAM, and the OSU micro-benchmarks](04-performance/benchmarks-hpl-hpcg-stream-osu.md)
+- [Strong and weak scaling studies](04-performance/strong-and-weak-scaling-studies.md)
+- [Profiling with `perf` and NVIDIA Nsight](04-performance/profiling-perf-and-nvidia-nsight.md)
+- [Process binding, CPU affinity, and NUMA](04-performance/process-binding-cpu-affinity-numa.md)
+- [Building scientific software with Spack and EasyBuild](03-parallel-programming/building-scientific-software-spack-easybuild.md)
+- [GPU computing basics with CUDA](03-parallel-programming/gpu-computing-basics-cuda.md)
+- [Hybrid MPI and OpenMP jobs](03-parallel-programming/hybrid-mpi-and-openmp-jobs.md)
+- [MPI basics with Open MPI and MPICH](03-parallel-programming/mpi-basics-open-mpi-mpich.md)
+- [OpenMP basics](03-parallel-programming/openmp-basics.md)
+- [Compilers and optimization flags for HPC](03-parallel-programming/compilers-and-optimization-flags.md)
 - [Storage tiers: home, project, and scratch](02-using-a-cluster/storage-tiers-home-project-scratch.md)
 - [Monitoring and accounting with `squeue`, `sacct`, and `seff`](02-using-a-cluster/monitoring-and-accounting-squeue-sacct-seff.md)
 - [Job arrays](02-using-a-cluster/job-arrays.md)
