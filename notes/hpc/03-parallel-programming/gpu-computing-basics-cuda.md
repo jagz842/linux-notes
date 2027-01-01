@@ -118,16 +118,50 @@ module load cuda
 ./vec_add
 ```
 
+### Measured results on an NVIDIA GeForce RTX 2080 SUPER (`sm_75`)
+
+Tested locally with **CUDA 12.0** (`nvcc -O3 -arch=sm_75`) on an **NVIDIA GeForce RTX 2080 SUPER** (Compute Capability `7.5`, 48 SMs, 8 GiB GDDR6, 256-bit bus) paired with an Intel Core i9-10980XE host.
+
+#### 1. PCIe transfer overhead vs. kernel time (`vec_add`)
+
+Using explicit `cudaMalloc`/`cudaMemcpy` and `cudaEventRecord` timers (plus a `CUDA_CHECK` error-handling macro), we compared single-core CPU `vec_add` against GPU runs with **pageable** (`malloc`) and **pinned** (`cudaMallocHost`) host memory:
+
+| Problem size | Mode | H2D transfer | Kernel time | D2H transfer | Total wall time | Kernel bandwidth |
+| --- | --- | --- | --- | --- | --- | --- |
+| **1M floats** (4 MB/array) | CPU (1 core) | — | — | — | `1.790 ms` | — |
+| **1M floats** (4 MB/array) | GPU (pageable) | `1.388 ms` (`6.0 GB/s`) | **`0.027 ms`** | `0.611 ms` | `2.027 ms` | **`464.2 GB/s`** |
+| **1M floats** (4 MB/array) | GPU (pinned) | `1.039 ms` (`8.1 GB/s`) | `0.136 ms` | `0.447 ms` | `1.623 ms` | — |
+| **16M floats** (64 MB/array) | CPU (1 core) | — | — | — | `28.291 ms` | — |
+| **16M floats** (64 MB/array) | GPU (pageable) | `17.834 ms` (`7.5 GB/s`) | **`0.461 ms`** | `8.210 ms` | `26.505 ms` | **`436.4 GB/s`** |
+| **16M floats** (64 MB/array) | GPU (pinned) | `17.221 ms` (`7.8 GB/s`) | `0.582 ms` | `7.531 ms` | `25.334 ms` | — |
+
+The numbers reproduce the opening incident directly: for 1M floats, the GPU kernel itself runs **66× faster** than the CPU (`0.027 ms` vs. `1.790 ms`), yet **98.6% of total time** is spent moving arrays over PCIe, making the pageable GPU run slower end-to-end than the CPU. Switching to pinned host memory (`cudaMallocHost`) avoids the driver's extra staging copy and trims transfer time, while real speedups come from keeping arrays resident in GPU memory across many iterations.
+
+#### 2. Coalesced vs. strided global memory access (16M floats, 64 MB copy)
+
+To measure the penalty of uncoalesced warp accesses, a copy kernel reads and writes `idx = (tid * stride) % n` across 16M floats (averaged over 10 runs):
+
+| Stride | Kernel time | Effective GDDR6 bandwidth | Slowdown vs. coalesced |
+| --- | --- | --- | --- |
+| `1` (coalesced) | `0.319 ms` | **`421.0 GB/s`** | `1.0×` |
+| `2` | `1.073 ms` | `125.1 GB/s` | `3.4×` |
+| `4` | `2.319 ms` | `57.9 GB/s` | `7.3×` |
+| `8` | `4.120 ms` | `32.6 GB/s` | `12.9×` |
+| `16` | `6.347 ms` | `21.1 GB/s` | `20.0×` |
+| `32` (worst-case warp stride) | `8.926 ms` | **`15.0 GB/s`** | **`28.0×`** |
+
+At `stride = 1`, each 32-thread warp merges into contiguous 128-byte cache-line transactions, reaching `421 GB/s` (85% of the RTX 2080 SUPER's 496 GB/s peak). At `stride = 32`, every thread in a warp hits a different cache line, wasting 96% of fetched bytes and collapsing bandwidth to `15 GB/s`.
+
 ## Verification
 
-Not yet tested on a live CUDA GPU node; `vec_add.cu`, `nvcc -arch=sm_80`, and `nvidia-smi --query-gpu` are standard CUDA Toolkit commands.
+Compiled and tested locally with `nvcc 12.0` (`-O3 -arch=sm_75`) on an NVIDIA GeForce RTX 2080 SUPER (`sm_75`, 8 GiB, driver `595.99.02`): verified `nvidia-smi --query-gpu`, `vec_add.cu` (`c[0]=3.0 c[n-1]=3.0`), pageable vs. pinned PCIe transfer timing, and coalesced vs. strided memory-bandwidth sweeps.
 
 ## Gotchas and follow-up
 
 - **Always check CUDA error codes:** Kernel launches are asynchronous; wrap API calls in an error-checking macro and call `cudaGetLastError()` after launches so silent out-of-bounds or invalid-architecture failures don't print zeros.
 - **Match `-arch=sm_XX` to the target GPU:** Compiling for `sm_90` (H100) and running on `sm_80` (A100) fails with `no kernel image is available for execution on the device`.
 - **Keep `CUDA_VISIBLE_DEVICES` untouched under Slurm:** Slurm sets `CUDA_VISIBLE_DEVICES` automatically for `--gres=gpu:N`; overriding it in your script can cause jobs to collide on GPU 0.
-- [ ] On a GPU machine, inspect `nvidia-smi --query-gpu=name,compute_cap,memory.total --format=csv` and compile `vec_add.cu`.
+- [x] On a GPU machine, inspect `nvidia-smi --query-gpu=name,compute_cap,memory.total --format=csv` and compile `vec_add.cu`.
 - [ ] Next note: [Building scientific software with Spack and EasyBuild](building-scientific-software-spack-easybuild.md).
 
 ## Sources and related notes

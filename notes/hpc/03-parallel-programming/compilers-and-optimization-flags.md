@@ -104,16 +104,60 @@ gcc -O3 -march=x86-64-v3 -g -fopt-info-vec-optimized saxpy.c -o saxpy_O3 && ./sa
 
 Using `x86-64-v3` (AVX2 + FMA, supported by virtually all modern x86_64 cluster CPUs from Intel Haswell / AMD Zen onward) avoids `SIGILL` across mixed partitions while still enabling 256-bit SIMD.
 
+### Measured results: memory-bound vs. compute-bound kernels
+
+Tested with **GCC 13.3.0** on an **Intel Core i9-10980XE** (Cascade Lake, AVX2 + FMA + AVX-512). First, `gcc -march=native -Q --help=target` confirms the host target:
+
+```text
+  -march=         cascadelake
+  -mtune=         cascadelake
+  -mavx2          [enabled]
+  -mavx512f       [enabled]
+  -mfma           [enabled]
+```
+
+And `-fopt-info-vec-optimized` on `saxpy.c` reports:
+
+```text
+saxpy.c:7:23: optimized: loop vectorized using 32 byte vectors
+```
+
+To contrast a **memory-bandwidth-bound** loop (`saxpy.c`, 50M doubles × 10 reps, ~800 MB working set) against a **compute-bound** L2-resident reduction (`dot_compute.c`, 4,096 doubles = 32 KB/array × 500k reps, plus an `isnan(NAN)` check):
+
+```c
+__attribute__((noinline))
+double dot_product(int n, const double *restrict x, const double *restrict y) {
+    double sum = 0.0;
+    for (int i = 0; i < n; i++) {
+        sum += x[i] * y[i];
+    }
+    return sum;
+}
+```
+
+| Compiler flags | SAXPY (memory-bound) | SAXPY bandwidth | Dot product (L2-resident) | Dot throughput | `isnan(NAN)` |
+| --- | --- | --- | --- | --- | --- |
+| `-O0` | `1.081 s` | `11.1 GB/s` | `4.512 s` | `0.9 GFLOP/s` | `1` (true) |
+| `-O2` | `0.683 s` | `17.6 GB/s` | `2.014 s` | `2.0 GFLOP/s` | `1` (true) |
+| `-O3` | `0.657 s` | `18.3 GB/s` | `2.043 s` | `2.0 GFLOP/s` | `1` (true) |
+| `-O3 -march=x86-64-v3` | `0.612 s` | `19.6 GB/s` | `1.930 s` | `2.1 GFLOP/s` | `1` (true) |
+| `-O3 -march=native` | `0.638 s` | `18.8 GB/s` | `1.992 s` | `2.1 GFLOP/s` | `1` (true) |
+| `-O3 -march=native -ffast-math` | — | — | **`0.518 s`** | **`7.9 GFLOP/s`** | **`0` (broken!)** |
+
+Two practical takeaways from these measurements:
+1. **SIMD cannot beat DRAM bandwidth:** Once `saxpy` is vectorized at `-O2`/`-O3`, moving from AVX2 (`x86-64-v3`) to AVX-512 (`native`) yields no further gain because a single core is already saturated on memory bandwidth (~19 GB/s).
+2. **IEEE-754 non-associativity blocks parallel reductions until relaxed:** Without `-ffast-math`, GCC must preserve strict left-to-right floating-point addition order in `sum += x[i] * y[i]`, capping throughput at ~2.1 GFLOP/s. Adding `-ffast-math` lets GCC use parallel SIMD accumulators (3.8× faster than `-O3`, 8.7× faster than `-O0`), but it also optimizes away `isnan(NAN)` to `0`—a silent trap if your code checks for `NaN` divergence.
+
 ## Verification
 
-Not yet benchmarked on a live cluster; `gcc -O3 -march=x86-64-v3 -fopt-info-vec-optimized` and `gcc -march=native -Q --help=target` are standard GCC 11+ options on Linux.
+Compiled and benchmarked locally with `gcc 13.3.0` on an Intel Core i9-10980XE (Ubuntu 24.04): verified `gcc -march=native -Q --help=target`, `-fopt-info-vec-optimized`, `saxpy.c`, and `dot_compute.c` across `-O0` through `-O3 -march=native -ffast-math`.
 
 ## Gotchas and follow-up
 
 - **Build on a compute node (or target the lowest common microarchitecture):** If you want `-march=native`, run your build inside an interactive `srun` session on the target partition.
 - **Beware `-ffast-math` in shared libraries:** In GCC, linking even one object file compiled with `-ffast-math` can link `crtfastmath.o`, which sets CPU flush-to-zero (FTZ) flags process-wide and alters floating-point behavior in unrelated libraries.
 - **Link optimized math libraries instead of hand-rolling linear algebra:** Always prefer vendor BLAS/LAPACK/FFTW (OpenBLAS, Intel oneMKL, AMD AOCL) over naive triple-nested loops.
-- [ ] Compile the `saxpy.c` example at `-O0`, `-O2`, and `-O3 -march=x86-64-v3` and compare runtime and `-fopt-info-vec` output.
+- [x] Compile the `saxpy.c` example at `-O0`, `-O2`, and `-O3 -march=x86-64-v3` and compare runtime and `-fopt-info-vec` output.
 - [ ] Next note: [OpenMP basics](openmp-basics.md).
 
 ## Sources and related notes

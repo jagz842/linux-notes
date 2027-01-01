@@ -109,16 +109,63 @@ export OMP_PLACES=cores
 ./omp_pi
 ```
 
+### Measured results on an 18-core / 36-thread CPU
+
+Tested with **GCC 13.3.0** (`-fopenmp`) on an **Intel Core i9-10980XE** (1 socket, 18 physical cores, 36 logical threads with SMT).
+
+#### 1. Data race without `reduction` (8 threads, 3 consecutive runs)
+
+Omitting `reduction(+:sum)` produces corrupted, non-deterministic answers (`expected 3.141592653590`):
+
+```text
+racy pi = 0.455168028575
+racy pi = 0.266272655103
+racy pi = 0.266272655103
+```
+
+#### 2. Thread scaling with `reduction(+:sum)` (`N = 200M`, `OMP_PROC_BIND=close OMP_PLACES=cores`)
+
+| `OMP_NUM_THREADS` | Wall time | Speedup vs. 1 thread | Notes |
+| --- | --- | --- | --- |
+| `1` | `0.2437 s` | `1.00×` | Single-core peak turbo frequency |
+| `2` | `0.1344 s` | `1.81×` | Near-linear scaling |
+| `4` | `0.0842 s` | `2.89×` | — |
+| `8` | `0.0480 s` | `5.08×` | All-core turbo frequency steps down as more cores activate |
+| `18` | `0.0325 s` | `7.50×` | All 18 physical cores active |
+| `36` | `0.0224 s` | `10.88×` | SMT (2 threads/core) hides floating-point division latency in `4.0 / (1.0 + x*x)` |
+
+#### 3. False sharing vs. 64-byte cache-line padding
+
+When each thread accumulates directly into an adjacent array slot (`double unpadded[tid]`), up to 8 `double`s share one 64-byte cache line and bounce between cores. Padding each slot to 64 bytes (`struct { double val; char pad[56]; }`) eliminates the contention (compiled at `-O1` so the store is not hoisted to a register; in real code, pointer aliasing or indirect writes trigger the same effect even at `-O3`):
+
+| `OMP_NUM_THREADS` | Unpadded (false sharing) | 64-byte padded | Slowdown |
+| --- | --- | --- | --- |
+| `4` | `0.0604 s` | `0.0572 s` | `1.06×` |
+| `8` | `0.0489 s` | `0.0377 s` | `1.30×` |
+| `18` | `0.0320 s` | `0.0209 s` | `1.53×` |
+
+#### 4. Loop scheduling on an imbalanced triangular loop (18 threads)
+
+When iteration `i` performs `4 * i` `sin()` evaluations (`N = 4,000`), `schedule(static)` gives the last thread the heaviest block while early threads finish and sit idle:
+
+| Schedule clause | Wall time (18 threads) | Speedup vs. `static` |
+| --- | --- | --- |
+| `schedule(static)` | `0.0378 s` | `1.00×` |
+| `schedule(dynamic, 16)` | `0.0275 s` | `1.37×` |
+| `schedule(guided)` | `0.0202 s` | `1.87×` |
+
+`guided` won here because it hands out large chunks early (low scheduling overhead) and shrinks chunk size near the end (tight load balance).
+
 ## Verification
 
-Not yet benchmarked on a multi-socket node; the `omp_pi.c` code uses standard OpenMP 4.5+ directives supported by GCC (`-fopenmp`), Clang (`-fopenmp`), and Intel `icx` (`-qopenmp`).
+Compiled and benchmarked locally with `gcc 13.3.0 -fopenmp` on an 18-core / 36-thread Intel Core i9-10980XE (Ubuntu 24.04): verified the data-race failure mode, `omp_pi.c` scaling from 1 to 36 threads, false-sharing cache-line padding, and `static` vs. `dynamic,16` vs. `guided` scheduling.
 
 ## Gotchas and follow-up
 
 - **Always set `OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK`:** If unset, OpenMP defaults to all logical CPUs on the node, oversubscribing your Slurm cgroup allocation and wrecking performance.
 - **Watch out for false sharing:** If thread `t` writes to `partial[t]` where `partial` is an array of `double`s, adjacent elements sit on the same 64-byte cache line and bounce between CPU cores. Use `reduction` or pad per-thread accumulators to 64 bytes.
 - **NUMA first-touch:** Initialize large arrays inside an `#pragma omp parallel for` loop with the same `schedule(static)` used during computation so pages land on the NUMA node of the thread that uses them.
-- [ ] Compile and run `omp_pi.c` with 1, 2, 4, and 8 threads and observe the speedup.
+- [x] Compile and run `omp_pi.c` with 1, 2, 4, and 8 threads and observe the speedup.
 - [ ] Next note: [MPI basics with Open MPI and MPICH](mpi-basics-open-mpi-mpich.md).
 
 ## Sources and related notes

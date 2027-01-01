@@ -9,6 +9,9 @@ The note helper adds a dated entry at the top of the queue. For notes added manu
 ## Reading queue
 
 <!-- entries -->
+- [ ] 2027-01-01 — [GPU computing basics with CUDA](../notes/hpc/03-parallel-programming/gpu-computing-basics-cuda.md) — Expanded with live RTX 2080 SUPER (`sm_75`) benchmarks: PCIe transfer vs. kernel time (pageable vs. pinned) and coalesced vs. strided GDDR6 bandwidth (28× drop at stride 32).
+- [ ] 2027-01-01 — [OpenMP basics](../notes/hpc/03-parallel-programming/openmp-basics.md) — Expanded with live 18-core/36-thread i9-10980XE measurements: data-race corruption, 1–36 thread scaling, false-sharing padding (1.53×), and `static` vs. `dynamic`/`guided` scheduling.
+- [ ] 2027-01-01 — [Compilers and optimization flags for HPC](../notes/hpc/03-parallel-programming/compilers-and-optimization-flags.md) — Expanded with live GCC 13.3.0 Cascade Lake benchmarks: memory-bound SAXPY vs. L2-resident dot product, `-ffast-math` 3.8× reduction speedup and `isnan(NAN)` breakage.
 - [ ] 2027-01-01 — [Deploying data platforms on Kubernetes vs. cloud managed services](../notes/data-engineering/05-lakehouse-and-operations/data-platforms-kubernetes-vs-cloud-managed.md) — Self-hosted K8s vs. cloud managed TCO, portable hybrid lakehouse blueprint, cost levers, and the Level 5 Prefect + Delta Lake quality-gated pipeline.
 - [ ] 2027-01-01 — [Data quality, lineage, and observability](../notes/data-engineering/05-lakehouse-and-operations/data-quality-lineage-and-observability.md) — Five pillars of data observability, Write-Audit-Publish (WAP), dbt/Pandera/OpenLineage tools, data contracts, and a Python audit script.
 - [ ] 2027-01-01 — [Workflow orchestration: Apache Airflow, Dagster, and Prefect](../notes/data-engineering/05-lakehouse-and-operations/workflow-orchestration-airflow-dagster-prefect.md) — Control plane vs. compute, Airflow vs. Dagster vs. Prefect, idempotency/logical dates, and side-by-side pipeline examples.
