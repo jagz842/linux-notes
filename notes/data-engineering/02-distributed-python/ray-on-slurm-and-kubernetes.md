@@ -153,7 +153,7 @@ Not yet tested on a live multi-node Slurm GPU cluster or KubeRay cluster. The Sl
 - **Multiple IPs on compute nodes:** `hostname --ip-address` can print both IPv4 and IPv6 addresses (or Ethernet + InfiniBand). Pick the specific cluster fabric IPv4 address (e.g., `ip -4 -o addr show ib0 | awk '{print $4}' | cut -d/ -f1`).
 - **NCCL over InfiniBand inside Ray Train:** For multi-node GPU training, ensure `NCCL_SOCKET_IFNAME` points at the fast fabric interface (e.g., `ib0`), just as you would for raw PyTorch DDP on Slurm.
 - [ ] On a Slurm VM or cluster, test the head-node startup (`ray start --head --block &` + `ray status`) and confirm `ray status` reports the exact allocated CPU/GPU count.
-- [ ] Level 2 complete! Next: [Level 3: Apache Spark](../README.md#level-3-apache-spark).
+- [ ] Level 2 complete! Next: [Spark architecture: driver, executors, DAGs, stages, and tasks](../03-apache-spark/spark-architecture-driver-executors-dags.md).
 
 ## Sources and related notes
 

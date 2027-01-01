@@ -52,11 +52,11 @@ Existing notes in other topics that this track builds on.
 
 ### Level 3: Apache Spark
 
-- Spark architecture: driver, executors, DAGs, stages, and tasks
-- Spark DataFrames, Spark SQL, and the Catalyst optimizer
-- Joins, shuffles, broadcast variables, and memory tuning
-- PySpark performance: avoiding Python UDF bottlenecks with Arrow/Pandas UDFs
-- Deploying Spark: standalone, YARN, and Kubernetes
+- [Spark architecture: driver, executors, DAGs, stages, and tasks](03-apache-spark/spark-architecture-driver-executors-dags.md)
+- [Spark DataFrames, Spark SQL, and the Catalyst optimizer](03-apache-spark/spark-dataframes-sql-and-catalyst.md)
+- [Joins, shuffles, broadcast variables, and memory tuning](03-apache-spark/spark-joins-shuffles-and-memory-tuning.md)
+- [PySpark performance: avoiding Python UDF bottlenecks with Arrow/Pandas UDFs](03-apache-spark/pyspark-performance-and-arrow-udfs.md)
+- [Deploying Spark: standalone, YARN, and Kubernetes](03-apache-spark/deploying-spark-standalone-yarn-kubernetes.md)
 
 **Level project:** Run a local/Docker PySpark pipeline that ingests raw logs, aggregates metrics, and writes partitioned Parquet, then inspect the Spark UI DAG.
 
@@ -80,6 +80,11 @@ Existing notes in other topics that this track builds on.
 ## New notes
 
 <!-- new-notes -->
+- [Deploying Spark: standalone, YARN, and Kubernetes](03-apache-spark/deploying-spark-standalone-yarn-kubernetes.md)
+- [PySpark performance: avoiding Python UDF bottlenecks with Arrow/Pandas UDFs](03-apache-spark/pyspark-performance-and-arrow-udfs.md)
+- [Joins, shuffles, broadcast variables, and memory tuning](03-apache-spark/spark-joins-shuffles-and-memory-tuning.md)
+- [Spark DataFrames, Spark SQL, and the Catalyst optimizer](03-apache-spark/spark-dataframes-sql-and-catalyst.md)
+- [Spark architecture: driver, executors, DAGs, stages, and tasks](03-apache-spark/spark-architecture-driver-executors-dags.md)
 - [Running Ray across multi-node GPU allocations on Slurm or Kubernetes](02-distributed-python/ray-on-slurm-and-kubernetes.md)
 - [Ray for AI/ML: Ray Data, Ray Train, Ray Tune, and Ray Serve](02-distributed-python/ray-for-ai-ml.md)
 - [Ray Core: tasks, actors, and the object store](02-distributed-python/ray-core-tasks-actors-object-store.md)
